@@ -6,7 +6,7 @@ import { settings } from './store.js';
 
 const DIR = 'audio/voice/';
 // Playback speed for Dyer's recordings (pitch kept natural). 1 = as generated.
-export const VOICE_RATE = 1.25;
+export const VOICE_RATE = 1;
 let index = {};
 const urls = new Map();   // key → blob URL (same-page, like the music)
 const pending = new Map();

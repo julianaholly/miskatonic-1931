@@ -11,7 +11,7 @@ import { execFileSync } from 'node:child_process';
 import { NODES } from '../src/story/act1.js';
 import { radioFilter } from './radio-filter.mjs';
 
-const VOICE_ID = 'jXkeB46JcPXXUSxzn3MD'; // "Edward", chosen by the author
+const VOICE_ID = '8mzjph6g2Ps3CDud5zDb'; // "Dyer 1931": designed with ElevenLabs Voice Design (1930s New England professor)
 const MODEL = 'eleven_multilingual_v2';
 const SETTINGS = { stability: 0.4, similarity_boost: 0.75 };
 const STRENGTH = 'voice'; // the game adds the continuous radio static underneath (sfx.bed)
