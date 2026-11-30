@@ -76,6 +76,22 @@ for (const id of ids) if (!canEnd.has(id)) errors.push(`${id}: no path to any en
 const used = new Set(ids.map((id) => NODES[id].ending).filter(Boolean));
 for (const e of ENDING_ORDER) if (!used.has(e)) errors.push(`ending "${e}" is never reached by any node`);
 
+// Voice recordings must still match the text they were made from
+{
+  const { existsSync, readFileSync } = await import('node:fs');
+  const file = new URL('../audio/voice/index.json', import.meta.url);
+  if (existsSync(file)) {
+    const index = JSON.parse(readFileSync(file, 'utf8'));
+    for (const [k, v] of Object.entries(index)) {
+      const m = k.match(/^(.*)-(\d+)$/);
+      const l = m && NODES[m[1]] && (NODES[m[1]].lines || [])[+m[2]];
+      if (!l) warnings.push(`voice ${k}: no such line any more (delete the recording)`);
+      else if (l.text !== v.t) warnings.push(`voice ${k}: the line was rewritten; regenerate with: node tools/voice-gen.mjs --force ${k}`);
+      if (!existsSync(new URL(`../audio/voice/${k}.mp3`, import.meta.url))) errors.push(`voice ${k}: listed but the mp3 is missing`);
+    }
+  }
+}
+
 const lineCount = ids.reduce((s, id) => s + (NODES[id].lines || []).length, 0);
 const choiceCount = ids.reduce((s, id) => s + (NODES[id].choices ? 1 : 0), 0);
 console.log(`${ids.length} nodes · ${lineCount} lines · ${choiceCount} decisions · ${used.size} endings`);

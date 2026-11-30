@@ -2,6 +2,7 @@
 // and runs real-time waits that survive a reload.
 import { NODES, START, INITIAL_VARS, ENDINGS } from './story/act1.js';
 import { load, save } from './store.js';
+import { voice } from './voice.js';
 
 const SAVE_KEY = 'm1931.game';
 const STORY_START = Date.UTC(1931, 0, 23, 13, 58); // in-story clock, 23 Jan 1931 13:58
@@ -185,12 +186,17 @@ export class Engine {
     const n = NODES[s.node];
     const lines = this.linesOf(n);
     const fast = this.settings.get('fast');
+    // a voice recording is keyed by node and the line's place in the story file
+    const keyOf = (l) => `${s.node}-${(n.lines || []).indexOf(l)}`;
+    voice.prefetch(lines.slice(s.step).map(keyOf));
     while (s.step < lines.length) {
       const l = lines[s.step];
-      const entry = { from: l.from, text: l.text, tone: l.tone, at: clockLabel(s.clock), tier: sanityTier(s.vars.sanity), sanity: s.vars.sanity };
+      const entry = { from: l.from, text: l.text, tone: l.tone, at: clockLabel(s.clock), tier: sanityTier(s.vars.sanity), sanity: s.vars.sanity, key: keyOf(l) };
       if (l.from === 'dyer') {
         this.ui.typing(true);
-        await delay((fast ? 700 : 1500) + Math.min(l.text.length * (fast ? 6 : 16), fast ? 700 : 2200)); // a breath between sentences
+        // a breath between sentences (shorter when his voice carries the line)
+        const voiced = voice.has(entry.key);
+        await delay(voiced ? (fast ? 500 : 900) : (fast ? 700 : 1500) + Math.min(l.text.length * (fast ? 6 : 16), fast ? 700 : 2200));
         if (run !== this.runId) return;
         this.ui.typing(false);
       } else {

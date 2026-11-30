@@ -4,6 +4,7 @@ import { ENDINGS, ENDING_ORDER, CHAPTERS, NODES } from './story/act1.js';
 import { load, save, remove, settings } from './store.js';
 import { init as initAudio, setEnabled as setSound, sfx } from './sfx.js';
 import { music } from './music.js';
+import { voice } from './voice.js';
 
 const $ = (id) => document.getElementById(id);
 const app = $('app');
@@ -45,6 +46,7 @@ function applySettings() {
   $('setNotify').setAttribute('aria-checked', s.notify);
   $('setSound').setAttribute('aria-checked', s.sound);
   $('setMusic').setAttribute('aria-checked', s.music);
+  $('setVoice').setAttribute('aria-checked', s.voice !== false);
   for (const b of $('setVol').children) b.setAttribute('aria-checked', b.dataset.v === s.musicVolume);
   music.refresh();
   for (const b of $('setDist').children) b.setAttribute('aria-checked', b.dataset.v === s.distortion);
@@ -162,7 +164,11 @@ function renderEntry(entry, animate) {
   if (entry.tone === 'horror') p.classList.add('horror');
   if (entry.from === 'dyer') tremor(p, entry);
   group.el.appendChild(p);
-  const text = entry.from === 'dyer' ? hesitate(entry.text, entry.sanity ?? 7, entry.tone === 'horror') : entry.text;
+  // A voiced line shows exactly what he says: no inserted hesitations (the voice carries them).
+  const speaking = animate && entry.from === 'dyer' && voice.has(entry.key);
+  const plain = speaking || entry.voiced;
+  const text = entry.from === 'dyer' && !plain ? hesitate(entry.text, entry.sanity ?? 7, entry.tone === 'horror') : entry.text;
+  if (speaking) return speakLine(entry, p, text, stick);
   if (!animate || entry.from !== 'dyer') {
     p.textContent = text;
     if (stick) toBottom();
@@ -190,6 +196,34 @@ function renderEntry(entry, animate) {
     };
     next();
   });
+}
+
+// Dyer's recorded voice plays while his line types out over the length of the recording.
+// Each clip opens and closes with a burst of static (about 0.35 s), so the typing sits inside that.
+async function speakLine(entry, p, text, stick) {
+  music.duck(true);
+  const playing = await voice.speak(entry.key);
+  if (!playing) { // could not play: type it the usual way
+    music.duck(false);
+    const fast = settings.get('fast');
+    const per = Math.min(fast ? 400 : 2200, text.length * (fast ? 10 : 34)) / text.length;
+    return new Promise((resolve) => { let n = 0; const t = setInterval(() => { p.textContent = text.slice(0, ++n); if (stick) toBottom(); if (n >= text.length) { clearInterval(t); resolve(); } }, per); });
+  }
+  entry.voiced = true;
+  const span = Math.max(400, voice.has(entry.key) * 1000 - 800);
+  const per = span / text.length;
+  const typed = new Promise((resolve) => {
+    let n = 0;
+    setTimeout(function next() {
+      p.textContent = text.slice(0, ++n);
+      if (stick) toBottom();
+      if (n >= text.length) return resolve();
+      setTimeout(next, per);
+    }, 300);
+  });
+  await Promise.all([typed, playing.ended]);
+  p.textContent = text;
+  music.duck(false);
 }
 
 function setTyping(on) {
@@ -366,6 +400,7 @@ function updateChrome(state) {
 }
 
 function rebuild(state) {
+  voice.stop();
   log.innerHTML = ''; group = null; typingRow = null; bottom.innerHTML = '';
   $('game').classList.remove('is-busy');
   for (const e of state.log) renderEntry(e, false);
@@ -441,7 +476,7 @@ function runMonitor() {
   };
   requestAnimationFrame(frame);
 }
-function leaveEnding() { monitorRun++; sfx.hush(); }
+function leaveEnding() { monitorRun++; sfx.hush(); voice.stop(); }
 
 // ── endings list ───────────────────────────────────────────────────
 function showEndings() {
@@ -574,6 +609,7 @@ $('setNotify').addEventListener('click', async () => {
 });
 $('setSound').addEventListener('click', () => { settings.set('sound', !settings.get('sound')); applySettings(); initAudio(); sfx.reply(); });
 $('setMusic').addEventListener('click', () => { settings.set('music', !settings.get('music')); applySettings(); music.start(); });
+$('setVoice').addEventListener('click', () => { const on = settings.get('voice') === false; settings.set('voice', on); applySettings(); if (on) voice.unlock(); else voice.stop(); });
 $('setVol').addEventListener('click', (ev) => { const v = ev.target.dataset.v; if (v) { settings.set('musicVolume', v); applySettings(); music.start(); } });
 $('setDist').addEventListener('click', (ev) => { const v = ev.target.dataset.v; if (v) { settings.set('distortion', v); applySettings(); } });
 $('setText').addEventListener('click', (ev) => { const v = ev.target.dataset.v; if (v) { settings.set('textSize', v); applySettings(); } });
@@ -595,13 +631,13 @@ $('eRewind').addEventListener('click', () => { leaveEnding(); show('game'); musi
 $('eTitleBtn').addEventListener('click', () => { leaveEnding(); show('title'); refreshTitle(); });
 
 // boot
-window.__m1931 = { music, engine, sfx }; // handy for testing in the browser console
+window.__m1931 = { music, engine, sfx, voice }; // handy for testing in the browser console
 // Button click sound on press (pointerdown), not on release; keyboard presses still click.
 let lastPress = 0;
 document.addEventListener('pointerdown', (ev) => { if (ev.target.closest('button')) { initAudio(); sfx.click(); lastPress = performance.now(); } }, true);
 document.addEventListener('click', (ev) => { if (ev.target.closest('button') && performance.now() - lastPress > 600) { initAudio(); sfx.click(); } }, true);
-document.addEventListener('pointerdown', () => { initAudio(); music.intro(); setTimeout(() => { $('tapSound').hidden = music.running; }, 300); }, { once: true });
-$('tapSound').addEventListener('click', () => { initAudio(); music.intro(); $('tapSound').hidden = true; });
+document.addEventListener('pointerdown', () => { initAudio(); voice.unlock(); music.intro(); setTimeout(() => { $('tapSound').hidden = music.running; }, 300); }, { once: true });
+$('tapSound').addEventListener('click', () => { initAudio(); voice.unlock(); music.intro(); $('tapSound').hidden = true; });
 applySettings();
 refreshTitle();
 show('title');

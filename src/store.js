@@ -22,7 +22,7 @@ export function remove(key) {
 }
 
 // Settings with defaults; fast mode is a testing aid, planned to be removed for the final version.
-const DEFAULTS = { fast: false, notify: false, sound: true, music: true, musicVolume: 'medium', distortion: 'full', textSize: 'm' };
+const DEFAULTS = { fast: false, notify: false, sound: true, music: true, voice: true, musicVolume: 'medium', distortion: 'full', textSize: 'm' };
 
 // Fast mode lasts for this visit only (sessionStorage), so the game always opens at real-time pace.
 let fastMemory = false;
