@@ -196,7 +196,7 @@ export class Engine {
         this.ui.typing(true);
         // a breath between sentences (shorter when his voice carries the line)
         const voiced = voice.has(entry.key);
-        await delay(voiced ? (fast ? 500 : 900) : (fast ? 700 : 1500) + Math.min(l.text.length * (fast ? 6 : 16), fast ? 700 : 2200));
+        await delay(voiced ? (fast ? 300 : 350) : (fast ? 700 : 1500) + Math.min(l.text.length * (fast ? 6 : 16), fast ? 700 : 2200));
         if (run !== this.runId) return;
         this.ui.typing(false);
       } else {

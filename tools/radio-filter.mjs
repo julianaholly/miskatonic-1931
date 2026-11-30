@@ -14,7 +14,7 @@ const STRENGTH = {
 
 export function radioFilter(input, output, strength = 'clear', seed = 1) {
   const s = STRENGTH[strength] || STRENGTH.clear;
-  const pad = 0.35; // seconds of static before and after the voice
+  const pad = 0.2; // seconds of static before and after the voice
   const voiceDur = parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', input]).toString());
   const D = (voiceDur + pad * 2).toFixed(3);
   const sr = 44100;

@@ -3,3 +3,5 @@ node_modules/
 .DS_Store
 # Local secrets written by `elevenlabs onboard`
 /.env
+# Unfiltered voice recordings (local cache for tools/voice-gen.mjs)
+audio/voice-raw/

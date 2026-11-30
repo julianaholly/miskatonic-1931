@@ -6,9 +6,8 @@
 //   node tools/voice-gen.mjs c1_          → chapter I (skips lines already generated with the same text)
 //   node tools/voice-gen.mjs --force c1_who-1  → redo one line
 // Needs ffmpeg. The key is read from ELEVENLABS_API_KEY and is never written anywhere.
-import { mkdirSync, existsSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdirSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { tmpdir } from 'node:os';
 import { NODES } from '../src/story/act1.js';
 import { radioFilter } from './radio-filter.mjs';
 
@@ -20,8 +19,10 @@ const STRENGTH = 'clear';
 const root = new URL('..', import.meta.url).pathname;
 const dir = root + 'audio/voice/';
 const indexFile = dir + 'index.json';
-const tmp = tmpdir() + '/m1931-voice/';
-mkdirSync(dir, { recursive: true }); mkdirSync(tmp, { recursive: true });
+// Clean recordings straight from ElevenLabs, kept locally (git-ignored) so the radio filter can be
+// re-applied without paying for the speech again. Speed is set in the game (VOICE_RATE in src/voice.js).
+const rawDir = root + 'audio/voice-raw/';
+mkdirSync(dir, { recursive: true }); mkdirSync(rawDir, { recursive: true });
 
 const args = process.argv.slice(2);
 const force = new Set();
@@ -67,10 +68,9 @@ for (const [id, n] of Object.entries(NODES)) {
     if (!force.has(k) && index[k] && index[k].t === l.text && existsSync(out)) { kept++; continue; }
     const prev = lines.slice(0, i).reverse().find((x) => x.from === 'dyer');
     const next = lines.slice(i + 1).find((x) => x.from === 'dyer');
-    const raw = tmp + k + '.mp3';
-    await speak(l.text, prev && prev.text, next && next.text, raw);
+    const raw = rawDir + k + '.mp3';
+    if (force.has(k) || !existsSync(raw) || !index[k] || index[k].t !== l.text) await speak(l.text, prev && prev.text, next && next.text, raw);
     radioFilter(raw, out, STRENGTH, seedOf(k));
-    rmSync(raw, { force: true });
     index[k] = { d: Math.round(duration(out) * 100) / 100, t: l.text };
     writeFileSync(indexFile, JSON.stringify(index, null, 1) + '\n');
     made++;

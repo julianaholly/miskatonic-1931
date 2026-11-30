@@ -5,6 +5,8 @@
 import { settings } from './store.js';
 
 const DIR = 'audio/voice/';
+// Playback speed for Dyer's recordings (pitch kept natural). 1 = as generated.
+export const VOICE_RATE = 1.25;
 let index = {};
 const urls = new Map();   // key → blob URL (same-page, like the music)
 const pending = new Map();
@@ -30,8 +32,8 @@ function fetchLine(key) {
 
 export const voice = {
   on() { return settings.get('voice') !== false; },
-  // Seconds of recording for this line, or 0 when it is not voiced (or the voice is off).
-  has(key) { return this.on() && index[key] ? index[key].d : 0; },
+  // Seconds this line takes to play at VOICE_RATE, or 0 when it is not voiced (or the voice is off).
+  has(key) { return this.on() && index[key] ? index[key].d / VOICE_RATE : 0; },
   // Start loading lines a little ahead, so they play without a gap.
   prefetch(keys) { if (this.on()) for (const k of keys) if (index[k]) fetchLine(k); },
   // Call from a tap.
@@ -50,6 +52,9 @@ export const voice = {
     if (!url) return null;
     const a = element();
     a.pause(); a.src = url; a.currentTime = 0;
+    // a new src resets the speed in some browsers, so set it each time
+    a.preservesPitch = true; a.webkitPreservesPitch = true;
+    a.defaultPlaybackRate = VOICE_RATE; a.playbackRate = VOICE_RATE;
     const ended = new Promise((res) => { a.onended = res; a.onerror = res; current = res; });
     try { await a.play(); } catch (e) { current = null; return null; }
     return { ended };

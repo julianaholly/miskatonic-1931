@@ -210,7 +210,8 @@ async function speakLine(entry, p, text, stick) {
     return new Promise((resolve) => { let n = 0; const t = setInterval(() => { p.textContent = text.slice(0, ++n); if (stick) toBottom(); if (n >= text.length) { clearInterval(t); resolve(); } }, per); });
   }
   entry.voiced = true;
-  const span = Math.max(400, voice.has(entry.key) * 1000 - 800);
+  // type from just after the opening static to a little before the voice stops
+  const span = Math.max(400, voice.has(entry.key) * 1000 - 550);
   const per = span / text.length;
   const typed = new Promise((resolve) => {
     let n = 0;
@@ -219,7 +220,7 @@ async function speakLine(entry, p, text, stick) {
       if (stick) toBottom();
       if (n >= text.length) return resolve();
       setTimeout(next, per);
-    }, 300);
+    }, 150);
   });
   await Promise.all([typed, playing.ended]);
   p.textContent = text;
