@@ -89,4 +89,43 @@ export const sfx = {
     live.clear();
   },
   signal() { noise(0.2, 0.03); setTimeout(() => this.incoming(), 220); },
+  // The open frequency: one continuous bed of shortwave hiss, a faint mains hum and the odd crackle,
+  // under Dyer's voice for as long as the player is on the frequency. level 0 fades it out.
+  bed(level) {
+    if (!ctx) return;
+    if (!bed) {
+      if (level <= 0) return;
+      const sr = ctx.sampleRate, len = sr * 9;
+      const buf = ctx.createBuffer(1, len, sr);
+      const d = buf.getChannelData(0);
+      let b0 = 0, b1 = 0, b2 = 0;
+      for (let i = 0; i < len; i++) {
+        const w = Math.random() * 2 - 1;           // soft (pinkish) hiss
+        b0 = 0.997 * b0 + w * 0.029; b1 = 0.985 * b1 + w * 0.032; b2 = 0.95 * b2 + w * 0.048;
+        d[i] = (b0 + b1 + b2 + w * 0.05) * 0.55;
+        if (Math.random() < 0.00012) {             // a crackle: a short decaying click
+          const amp = (Math.random() - 0.5) * 1.4;
+          for (let k = 0; k < 90 && i + k < len; k++) d[i + k] += amp * Math.exp(-k / 14) * (Math.random() * 2 - 1);
+        }
+      }
+      for (let i = 0; i < 2000; i++) { const f = i / 2000; d[i] = d[i] * f + d[len - 2000 + i] * (1 - f); } // seamless loop
+      const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 380;
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 3400;
+      const g = ctx.createGain(); g.gain.value = 0;
+      src.connect(hp).connect(lp).connect(g).connect(ctx.destination);
+      const hum = ctx.createOscillator(); hum.frequency.value = 60;
+      const hum2 = ctx.createOscillator(); hum2.frequency.value = 120;
+      const hg = ctx.createGain(); hg.gain.value = 0.05;
+      hum.connect(hg); hum2.connect(hg); hg.connect(g);
+      src.start(); hum.start(); hum2.start();
+      bed = { g };
+    }
+    const target = enabled ? Math.max(0, level) : 0;
+    const t = ctx.currentTime;
+    bed.g.gain.cancelScheduledValues(t);
+    bed.g.gain.setValueAtTime(bed.g.gain.value, t);
+    bed.g.gain.linearRampToValueAtTime(target, t + 1.2);
+  },
 };
+let bed = null;

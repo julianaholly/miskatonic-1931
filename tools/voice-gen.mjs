@@ -14,7 +14,7 @@ import { radioFilter } from './radio-filter.mjs';
 const VOICE_ID = 'jXkeB46JcPXXUSxzn3MD'; // "Edward", chosen by the author
 const MODEL = 'eleven_multilingual_v2';
 const SETTINGS = { stability: 0.4, similarity_boost: 0.75 };
-const STRENGTH = 'clear';
+const STRENGTH = 'voice'; // the game adds the continuous radio static underneath (sfx.bed)
 
 const root = new URL('..', import.meta.url).pathname;
 const dir = root + 'audio/voice/';
@@ -70,8 +70,8 @@ for (const [id, n] of Object.entries(NODES)) {
     const next = lines.slice(i + 1).find((x) => x.from === 'dyer');
     const raw = rawDir + k + '.mp3';
     if (force.has(k) || !existsSync(raw) || !index[k] || index[k].t !== l.text) await speak(l.text, prev && prev.text, next && next.text, raw);
-    radioFilter(raw, out, STRENGTH, seedOf(k));
-    index[k] = { d: Math.round(duration(out) * 100) / 100, t: l.text };
+    const pad = radioFilter(raw, out, STRENGTH, seedOf(k));
+    index[k] = { d: Math.round(duration(out) * 100) / 100, p: pad, t: l.text }; // p: seconds before and after the voice
     writeFileSync(indexFile, JSON.stringify(index, null, 1) + '\n');
     made++;
     process.stdout.write(`${k} `);

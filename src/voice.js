@@ -34,6 +34,8 @@ export const voice = {
   on() { return settings.get('voice') !== false; },
   // Seconds this line takes to play at VOICE_RATE, or 0 when it is not voiced (or the voice is off).
   has(key) { return this.on() && index[key] ? index[key].d / VOICE_RATE : 0; },
+  // Seconds (at VOICE_RATE) before the voice starts and after it ends within the clip.
+  lead(key) { return index[key] ? (index[key].p ?? 0.35) / VOICE_RATE : 0; },
   // Start loading lines a little ahead, so they play without a gap.
   prefetch(keys) { if (this.on()) for (const k of keys) if (index[k]) fetchLine(k); },
   // Call from a tap.

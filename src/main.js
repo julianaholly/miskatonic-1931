@@ -18,6 +18,15 @@ function show(id) {
   if (id === 'title') { music.cue('main'); music.unfade(); }
   if (id === 'game' && engine && engine.state) music.cue(cueFor(engine.state));
   drawFrame();
+  updateBed();
+}
+
+// The open frequency under Dyer's voice: continuous while on the game screen, low while he is away.
+const BED = { on: 0.13, away: 0.04 };
+function updateBed() {
+  const st = engine && engine.state;
+  const onAir = current === 'game' && st && voice.on() && st.phase !== 'ending';
+  sfx.bed(!onAir ? 0 : $('game').classList.contains('is-busy') ? BED.away : BED.on);
 }
 
 // ── cracked-glass frame, sized to the panel ─────────────────────────
@@ -47,6 +56,7 @@ function applySettings() {
   $('setSound').setAttribute('aria-checked', s.sound);
   $('setMusic').setAttribute('aria-checked', s.music);
   $('setVoice').setAttribute('aria-checked', s.voice !== false);
+  updateBed();
   for (const b of $('setVol').children) b.setAttribute('aria-checked', b.dataset.v === s.musicVolume);
   music.refresh();
   for (const b of $('setDist').children) b.setAttribute('aria-checked', b.dataset.v === s.distortion);
@@ -210,8 +220,9 @@ async function speakLine(entry, p, text, stick) {
     return new Promise((resolve) => { let n = 0; const t = setInterval(() => { p.textContent = text.slice(0, ++n); if (stick) toBottom(); if (n >= text.length) { clearInterval(t); resolve(); } }, per); });
   }
   entry.voiced = true;
-  // type from just after the opening static to a little before the voice stops
-  const span = Math.max(400, voice.has(entry.key) * 1000 - 550);
+  // type from where the voice starts to a little before it stops
+  const lead = voice.lead(entry.key) * 1000;
+  const span = Math.max(400, voice.has(entry.key) * 1000 - lead * 2 - 120);
   const per = span / text.length;
   const typed = new Promise((resolve) => {
     let n = 0;
@@ -220,7 +231,7 @@ async function speakLine(entry, p, text, stick) {
       if (stick) toBottom();
       if (n >= text.length) return resolve();
       setTimeout(next, per);
-    }, 150);
+    }, lead);
   });
   await Promise.all([typed, playing.ended]);
   p.textContent = text;
@@ -307,7 +318,7 @@ function fmt(ms) {
 
 function renderBusy(until, status) {
   bottom.innerHTML = '';
-  $('game').classList.add('is-busy');
+  $('game').classList.add('is-busy'); updateBed();
   const total = Math.max(1, (engine.state.waitMinutes || 1) * 60000);
   const panel = document.createElement('div');
   panel.className = 'busy';
@@ -352,7 +363,7 @@ function renderBusy(until, status) {
 function clearBusyPanel(signalBack) {
   clearInterval(busyTimer); busyTimer = null;
   music.waiting(false);
-  $('game').classList.remove('is-busy');
+  $('game').classList.remove('is-busy'); updateBed();
   if (bottom.querySelector('.busy')) bottom.innerHTML = '';
   if (signalBack) {
     sfx.signal();
@@ -403,7 +414,7 @@ function updateChrome(state) {
 function rebuild(state) {
   voice.stop();
   log.innerHTML = ''; group = null; typingRow = null; bottom.innerHTML = '';
-  $('game').classList.remove('is-busy');
+  $('game').classList.remove('is-busy'); updateBed();
   for (const e of state.log) renderEntry(e, false);
   updateChrome(state);
   toBottom();

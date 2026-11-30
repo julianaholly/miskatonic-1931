@@ -1,5 +1,5 @@
 // Turns a clean voice recording into a 1931 shortwave transmission (needs ffmpeg).
-// Run: node tools/radio-filter.mjs <in.mp3> <out.mp3> [clear|far]
+// Run: node tools/radio-filter.mjs <in.mp3> <out.mp3> [voice|clear|far]
 //  - narrow, boxy AM band and valve warmth (soft overdrive, compression)
 //  - signal fading: the voice slowly swells and sinks as the signal drifts
 //  - hiss, crackle and pops, a faint mains hum
@@ -8,13 +8,15 @@
 import { execFileSync } from 'node:child_process';
 
 const STRENGTH = {
+  // the voice alone, boxy and warm, steady: the game plays the hiss, hum and crackle continuously underneath
+  voice: { lo: 330, hi: 2900, drive: 2.2, fade: 0, hiss: 0, crackle: 0, hum: 0, whistle: 0, burst: 0, pad: 0.06 },
   clear: { lo: 330, hi: 2900, drive: 2.2, fade: 0.22, hiss: 0.016, crackle: 0.0006, hum: 0.006, whistle: 0.006, burst: 0.18 },
   far:   { lo: 420, hi: 2300, drive: 3.2, fade: 0.5,  hiss: 0.026, crackle: 0.0018, hum: 0.01,  whistle: 0.012, burst: 0.3 },
 };
 
 export function radioFilter(input, output, strength = 'clear', seed = 1) {
   const s = STRENGTH[strength] || STRENGTH.clear;
-  const pad = 0.2; // seconds of static before and after the voice
+  const pad = s.pad ?? 0.2; // seconds before and after the voice (static bursts, when the strength has them)
   const voiceDur = parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', input]).toString());
   const D = (voiceDur + pad * 2).toFixed(3);
   const sr = 44100;
@@ -36,6 +38,7 @@ export function radioFilter(input, output, strength = 'clear', seed = 1) {
     `[v][n][c][h]amix=inputs=4:duration=first:normalize=0,highpass=f=80,lowpass=f=4200,lowpass=f=4200,loudnorm=I=-17:TP=-1.5:LRA=9,alimiter=limit=0.9[o]`,
   ].join(';');
   execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', input, '-filter_complex', graph, '-map', '[o]', '-ac', '1', '-ar', String(sr), '-b:a', '80k', output]);
+  return pad;
 }
 
 if (process.argv[1] && process.argv[1].endsWith('radio-filter.mjs')) {
