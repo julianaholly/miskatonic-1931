@@ -130,9 +130,9 @@ button:focus-visible, [tabindex]:focus-visible { outline: 1px solid var(--gold-h
 .t-block .corner.tr { right: -8px; top: 0; border-right-width: 1px; border-top-width: 1px; }
 .t-block .corner.bl { left: -8px; bottom: 0; border-left-width: 1px; border-bottom-width: 1px; }
 .t-block .corner.br { right: -8px; bottom: 0; border-right-width: 1px; border-bottom-width: 1px; }
-.incoming { display: flex; align-items: center; gap: 8px; height: 14px; font-size: 10px; letter-spacing: 0.24em; color: var(--pale); }
-.incoming .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold-hi); box-shadow: 0 0 8px rgba(212,160,74,0.8); animation: blink 2s steps(1, end) infinite; }
-.incoming .word { display: inline-block; width: 92px; white-space: nowrap; }
+.incoming { display: flex; align-items: center; height: 14px; font-size: 10px; letter-spacing: 0.24em; color: var(--pale); }
+.incoming .dot { flex: none; margin-right: 12px; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-hi); box-shadow: 0 0 8px rgba(212,160,74,0.8); animation: blink 2s steps(1, end) infinite; }
+.incoming .word { flex: none; display: inline-block; width: 92px; white-space: nowrap; text-align: left; }
 .caret { display: inline-block; width: 6px; height: 10px; margin-left: 2px; background: var(--pale); vertical-align: -1px; animation: caret 0.8s steps(1, end) infinite; }
 .year { font-size: 15px; letter-spacing: 0.6em; padding-left: 0.6em; color: var(--bone); }
 .subtitle { margin: 6px 0 0; font-size: 11px; line-height: 1.7; letter-spacing: 0.06em; text-align: center; color: var(--pale); }
