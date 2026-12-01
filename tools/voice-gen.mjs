@@ -8,6 +8,7 @@
 // Needs ffmpeg. The key is read from ELEVENLABS_API_KEY and is never written anywhere.
 import { mkdirSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { NODES } from '../src/story/act1.js';
 import { radioFilter } from './radio-filter.mjs';
 
@@ -71,7 +72,8 @@ for (const [id, n] of Object.entries(NODES)) {
     const raw = rawDir + k + '.mp3';
     if (force.has(k) || !existsSync(raw) || !index[k] || index[k].t !== l.text) await speak(l.text, prev && prev.text, next && next.text, raw);
     const pad = radioFilter(raw, out, STRENGTH, seedOf(k));
-    index[k] = { d: Math.round(duration(out) * 100) / 100, p: pad, t: l.text }; // p: seconds before and after the voice
+    const h = createHash('md5').update(readFileSync(out)).digest('hex').slice(0, 8); // fingerprint: busts phone caches
+    index[k] = { d: Math.round(duration(out) * 100) / 100, p: pad, h, t: l.text }; // p: seconds before and after the voice
     writeFileSync(indexFile, JSON.stringify(index, null, 1) + '\n');
     made++;
     process.stdout.write(`${k} `);

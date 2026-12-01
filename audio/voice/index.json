@@ -2,276 +2,331 @@
  "c1_start-1": {
   "d": 1.36,
   "p": 0.06,
+  "h": "79c0f2e4",
   "t": "Is this set working?"
  },
  "c1_start-2": {
   "d": 2.09,
   "p": 0.06,
+  "h": "bd987c5a",
   "t": "Can anyone read me? Anyone at all?"
  },
  "c1_who-0": {
   "d": 3.68,
   "p": 0.06,
+  "h": "2df14d2d",
   "t": "Thank God. Two hours on this key and nothing but static."
  },
  "c1_who-1": {
   "d": 3.81,
   "p": 0.06,
+  "h": "0e00d448",
   "t": "Who is— forgive me. Yes. Of course you would ask that."
  },
  "c1_read-0": {
   "d": 3.16,
   "p": 0.06,
+  "h": "327340c1",
   "t": "Thank God. Two hours on this key and nothing but static."
  },
  "c1_what-0": {
   "d": 2.43,
   "p": 0.06,
+  "h": "baacb2b5",
   "t": "I hardly know where to begin."
  },
  "c1_what-1": {
   "d": 3.11,
   "p": 0.06,
+  "h": "b3ff4006",
   "t": "Forgive me. I should have begun with who I am."
  },
  "c1_intro-0": {
   "d": 6.45,
   "p": 0.06,
+  "h": "81bf5bdc",
   "t": "Dyer. William Dyer. Miskatonic University. Geology."
  },
  "c1_intro-1": {
   "d": 2.85,
   "p": 0.06,
+  "h": "24ed6415",
   "t": "You're the base camp operator? McMurdo Sound?"
  },
  "c1_where-0": {
   "d": 4.41,
   "p": 0.06,
+  "h": "476a34fb",
   "t": "Lake's advance camp. Four hundred miles south-west of you."
  },
  "c1_where-1": {
   "d": 5.83,
   "p": 0.06,
+  "h": "94e12801",
   "t": "Lake stopped answering yesterday. Danforth and I flew out to see why."
  },
  "c1_where-2": {
   "d": 2.56,
   "p": 0.06,
+  "h": "6000b94b",
   "t": "Danforth is one of my students. He's with me."
  },
  "c1_safe-0": {
   "d": 3.11,
   "p": 0.06,
+  "h": "e47d463c",
   "t": "For the moment. Cold, and shaken."
  },
  "c1_safe-1": {
   "d": 4.36,
   "p": 0.06,
+  "h": "c38cb7e2",
   "t": "I'll tell you what we found, but I want it on record. Are you logging this?"
  },
  "c1_find-0": {
   "d": 3.74,
   "p": 0.06,
+  "h": "9f91aaaf",
   "t": "The wind did a good deal of damage. That much we expected."
  },
  "c1_find-1": {
   "d": 5.72,
   "p": 0.06,
+  "h": "02615d44",
   "t": "The tents are down. The aeroplane shelter is torn open. From the inside."
  },
  "c1_find-2": {
   "d": 2.38,
   "p": 0.06,
+  "h": "4998542f",
   "t": "The dogs are dead. All of them."
  },
  "c1_dogs-0": {
   "d": 4.41,
   "p": 0.06,
+  "h": "d39ceded",
   "t": "I'm not certain anything killed them, in the ordinary sense."
  },
  "c1_dogs-1": {
   "d": 5.17,
   "p": 0.06,
+  "h": "1dc6079a",
   "t": "They are not as we left them. Someone has been careful with them."
  },
  "c1_dogs-2": {
   "d": 2.19,
   "p": 0.06,
+  "h": "fb99edda",
   "t": "As one is careful in a laboratory."
  },
  "c1_men-0": {
   "d": 3.27,
   "p": 0.06,
+  "h": "8cb61704",
   "t": "Eleven bodies. I've counted twice."
  },
  "c1_men-1": {
   "d": 2.66,
   "p": 0.06,
+  "h": "d5616872",
   "t": "Gedney isn't among them. Neither is one of the dogs."
  },
  "c1_06-0": {
   "d": 4.41,
   "p": 0.06,
+  "h": "bc86278b",
   "t": "Lake's specimens are gone too. The ones from the cave."
  },
  "c1_06-1": {
   "d": 6.03,
   "p": 0.06,
+  "h": "33cfe557",
   "t": "He wired us about them last week. Fourteen of them. Barrel-shaped, eight feet long."
  },
  "c1_06-2": {
   "d": 1.78,
   "p": 0.06,
+  "h": "3c4da84d",
   "t": "He thought they were fossils."
  },
  "c1_07a-0": {
   "d": 4.47,
   "p": 0.06,
+  "h": "e73273b4",
   "t": "Some are missing. Six are buried, in the snow past the drill."
  },
  "c1_07a-1": {
   "d": 5.07,
   "p": 0.06,
+  "h": "f2c7a9d1",
   "t": "The graves are shaped like five-pointed stars. Very neat."
  },
  "c1_07a-2": {
   "d": 2.06,
   "p": 0.06,
+  "h": "acaa0ddf",
   "t": "Too neat, Danforth says."
  },
  "c1_07b-0": {
   "d": 3.92,
   "p": 0.06,
+  "h": "811d8129",
   "t": "By the drill. Looking at the graves."
  },
  "c1_07b-1": {
   "d": 4.36,
   "p": 0.06,
+  "h": "600b9cae",
   "t": "Six mounds in the snow, shaped like five-pointed stars."
  },
  "c1_07b-2": {
   "d": 2.06,
   "p": 0.06,
+  "h": "5a4e99aa",
   "t": "He hasn't moved for ten minutes."
  },
  "c1_08-0": {
   "d": 3.21,
   "p": 0.06,
+  "h": "54097c75",
   "t": "Danforth wants to search Lake's tent for his notebook."
  },
  "c1_08-1": {
   "d": 3.53,
   "p": 0.06,
+  "h": "5ebdea5a",
   "t": "I want to get back in the air before the light goes."
  },
  "c1_08-2": {
   "d": 1.02,
   "p": 0.06,
+  "h": "6e8dd434",
   "t": "What do you say?"
  },
  "c1_09a-0": {
   "d": 2.93,
   "p": 0.06,
+  "h": "a2499a7f",
   "t": "Very well. Give me a few minutes. Stay on the frequency."
  },
  "c1_09f-1": {
   "d": 3.16,
   "p": 0.06,
+  "h": "7a18f846",
   "t": "Found it. Lake's field book, frozen to his cot."
  },
  "c1_09f-2": {
   "d": 5.9,
   "p": 0.06,
+  "h": "230456d5",
   "t": "His last pages are sketches. A barrel shape, ridged, with wings folded like a fan."
  },
  "c1_09f-3": {
   "d": 1.78,
   "p": 0.06,
+  "h": "1381247b",
   "t": "He writes that they were not fossils."
  },
  "c1_09f-4": {
   "d": 1.96,
   "p": 0.06,
+  "h": "9e92479a",
   "t": "He writes that one of them moved."
  },
  "c1_09b-0": {
   "d": 3.11,
   "p": 0.06,
+  "h": "f4b291d0",
   "t": "Agreed. I'll pull Danforth away from the graves."
  },
  "c1_09b-1": {
   "d": 1.83,
   "p": 0.06,
+  "h": "e207e6c9",
   "t": "He keeps asking who dug them."
  },
  "c1_10-0": {
   "d": 2.32,
   "p": 0.06,
+  "h": "64ad3140",
   "t": "Base. One more thing."
  },
  "c1_10-1": {
   "d": 3.94,
   "p": 0.06,
+  "h": "87be6ed9",
   "t": "There are sledge tracks going west. Toward the range. Fresh ones."
  },
  "c1_10-2": {
   "d": 4.52,
   "p": 0.06,
+  "h": "51782e29",
   "t": "Someone took a sledge and a dog over the pass. It may be Gedney."
  },
  "c1_11a-0": {
   "d": 2.8,
   "p": 0.06,
+  "h": "dbdde250",
   "t": "That's what I hoped you'd say."
  },
  "c1_11a-1": {
   "d": 5.2,
   "p": 0.06,
+  "h": "e7db0da8",
   "t": "Lake measured those peaks. Thirty thousand feet, some of them."
  },
  "c1_11a-2": {
   "d": 2.74,
   "p": 0.06,
+  "h": "692f3696",
   "t": "We'll need every foot of ceiling the plane has."
  },
  "c1_11b-0": {
   "d": 1.07,
   "p": 0.06,
+  "h": "5dac6e14",
   "t": "I hear you. I do."
  },
  "c1_11b-1": {
   "d": 3.03,
   "p": 0.06,
+  "h": "c0f18cd8",
   "t": "But if he's out there, he has a day of rations at most."
  },
  "c1_11b-2": {
   "d": 3.81,
   "p": 0.06,
+  "h": "f7fbc8b9",
   "t": "We'll look, and turn back at the first sign of trouble. You have my word."
  },
  "c1_12-0": {
   "d": 4.23,
   "p": 0.06,
+  "h": "8b6b274e",
   "t": "Before we go. Is there anything I should take from the camp?"
  },
  "c1_12-1": {
   "d": 2.09,
   "p": 0.06,
+  "h": "70e1c1f6",
   "t": "We have room for one more crate."
  },
  "c1_13-0": {
   "d": 2.9,
   "p": 0.06,
+  "h": "2670d06b",
   "t": "Done. Danforth's lashing it down."
  },
  "c1_13-1": {
   "d": 3.4,
   "p": 0.06,
+  "h": "71f5a8e1",
   "t": "Fuelling now. It's slow work at forty below."
  },
  "c1_13-2": {
   "d": 1.65,
   "p": 0.06,
+  "h": "9d75153a",
   "t": "I'll call you when we're airborne."
  }
 }

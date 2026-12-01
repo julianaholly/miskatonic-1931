@@ -12,7 +12,9 @@ const urls = new Map();   // key → blob URL (same-page, like the music)
 const pending = new Map();
 let el = null, unlocked = false, current = null;
 
-fetch(DIR + 'index.json').then((r) => (r.ok ? r.json() : {})).then((j) => { index = j || {}; }).catch(() => {});
+// The list is always checked fresh; each clip's address carries a fingerprint of its contents (h),
+// so a re-recorded line is never served from a phone's cache (audio is cached for a week).
+fetch(DIR + 'index.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).then((j) => { index = j || {}; }).catch(() => {});
 
 function element() {
   if (!el) { el = new Audio(); el.preload = 'auto'; }
@@ -22,7 +24,8 @@ function element() {
 function fetchLine(key) {
   if (urls.has(key)) return Promise.resolve(urls.get(key));
   if (pending.has(key)) return pending.get(key);
-  const p = fetch(DIR + key + '.mp3')
+  const v = index[key] && index[key].h;
+  const p = fetch(DIR + key + '.mp3' + (v ? `?v=${v}` : ''))
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); })
     .then((b) => { const u = URL.createObjectURL(b); urls.set(key, u); pending.delete(key); return u; })
     .catch(() => { pending.delete(key); return null; });
