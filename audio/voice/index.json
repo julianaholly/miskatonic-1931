@@ -1,213 +1,248 @@
 {
  "c1_start-1": {
-  "d": 1.36,
+  "d": 1.72,
   "p": 0.06,
-  "h": "79c0f2e4",
-  "t": "Is this set working?"
+  "h": "c60b84c1",
+  "t": "Is this set working?",
+  "dir": "[desperate, voice cracking] Is this set working?"
  },
  "c1_start-2": {
-  "d": 2.09,
+  "d": 2.35,
   "p": 0.06,
-  "h": "bd987c5a",
-  "t": "Can anyone read me? Anyone at all?"
+  "h": "2cd807a9",
+  "t": "Can anyone read me? Anyone at all?",
+  "dir": "[urgent] Can anyone read me? [pleading] Anyone at all?"
  },
  "c1_who-0": {
-  "d": 3.68,
+  "d": 5.41,
   "p": 0.06,
-  "h": "2df14d2d",
-  "t": "Thank God. Two hours on this key and nothing but static."
+  "h": "827e0008",
+  "t": "Thank God. Two hours on this key and nothing but static.",
+  "dir": "[relieved, near tears] Thank God. [exhales shakily] Two hours on this key and nothing but static."
  },
  "c1_who-1": {
-  "d": 3.81,
+  "d": 6.35,
   "p": 0.06,
-  "h": "0e00d448",
-  "t": "Who is— forgive me. Yes. Of course you would ask that."
+  "h": "50823f71",
+  "t": "Who is— forgive me. Yes. Of course you would ask that.",
+  "dir": "[flustered] Who is— [catches himself] forgive me. Yes. [weary laugh] Of course you would ask that."
  },
  "c1_read-0": {
-  "d": 3.16,
+  "d": 5.56,
   "p": 0.06,
-  "h": "327340c1",
-  "t": "Thank God. Two hours on this key and nothing but static."
+  "h": "b45e407e",
+  "t": "Thank God. Two hours on this key and nothing but static.",
+  "dir": "[relieved, near tears] Thank God. [exhales shakily] Two hours on this key and nothing but static."
  },
  "c1_what-0": {
-  "d": 2.43,
+  "d": 1.88,
   "p": 0.06,
-  "h": "baacb2b5",
-  "t": "I hardly know where to begin."
+  "h": "6308104e",
+  "t": "I hardly know where to begin.",
+  "dir": "[overwhelmed, quietly] I hardly know where to begin."
  },
  "c1_what-1": {
-  "d": 3.11,
+  "d": 3.63,
   "p": 0.06,
-  "h": "b3ff4006",
-  "t": "Forgive me. I should have begun with who I am."
+  "h": "42963455",
+  "t": "Forgive me. I should have begun with who I am.",
+  "dir": "[collecting himself] Forgive me. I should have begun with who I am."
  },
  "c1_intro-0": {
-  "d": 6.45,
+  "d": 4.21,
   "p": 0.06,
-  "h": "81bf5bdc",
-  "t": "Dyer. William Dyer. Miskatonic University. Geology."
+  "h": "1decf2da",
+  "t": "Dyer. William Dyer. Miskatonic University. Geology.",
+  "dir": "[formal, steadying himself] Dyer. William Dyer. Miskatonic University. Geology."
  },
  "c1_intro-1": {
-  "d": 2.85,
+  "d": 3.16,
   "p": 0.06,
-  "h": "24ed6415",
-  "t": "You're the base camp operator? McMurdo Sound?"
+  "h": "db98ea0b",
+  "t": "You're the base camp operator? McMurdo Sound?",
+  "dir": "[hopeful] You're the base camp operator? McMurdo Sound?"
  },
  "c1_where-0": {
-  "d": 4.41,
+  "d": 4.02,
   "p": 0.06,
-  "h": "476a34fb",
-  "t": "Lake's advance camp. Four hundred miles south-west of you."
+  "h": "0c9df1bf",
+  "t": "Lake's advance camp. Four hundred miles south-west of you.",
+  "dir": "[matter-of-fact] Lake's advance camp. Four hundred miles south-west of you."
  },
  "c1_where-1": {
-  "d": 5.83,
+  "d": 4.28,
   "p": 0.06,
-  "h": "94e12801",
-  "t": "Lake stopped answering yesterday. Danforth and I flew out to see why."
+  "h": "0e9224f7",
+  "t": "Lake stopped answering yesterday. Danforth and I flew out to see why.",
+  "dir": "[grave] Lake stopped answering yesterday. Danforth and I flew out to see why."
  },
  "c1_where-2": {
-  "d": 2.56,
-  "p": 0.06,
-  "h": "6000b94b",
-  "t": "Danforth is one of my students. He's with me."
- },
- "c1_safe-0": {
-  "d": 3.11,
-  "p": 0.06,
-  "h": "e47d463c",
-  "t": "For the moment. Cold, and shaken."
- },
- "c1_safe-1": {
   "d": 4.36,
   "p": 0.06,
-  "h": "c38cb7e2",
-  "t": "I'll tell you what we found, but I want it on record. Are you logging this?"
+  "h": "663fdf3e",
+  "t": "Danforth is one of my students. He's with me.",
+  "dir": "[softer, protective] Danforth is one of my students. He's with me."
+ },
+ "c1_safe-0": {
+  "d": 4.83,
+  "p": 0.06,
+  "h": "41d3a430",
+  "t": "For the moment. Cold, and shaken.",
+  "dir": "[tired] For the moment. [shivering] Cold, and shaken."
+ },
+ "c1_safe-1": {
+  "d": 5.22,
+  "p": 0.06,
+  "h": "7d30c111",
+  "t": "I'll tell you what we found, but I want it on record. Are you logging this?",
+  "dir": "[serious, deliberate] I'll tell you what we found, but I want it on record. Are you logging this?"
  },
  "c1_find-0": {
-  "d": 3.74,
+  "d": 3.47,
   "p": 0.06,
-  "h": "9f91aaaf",
-  "t": "The wind did a good deal of damage. That much we expected."
+  "h": "45769a91",
+  "t": "The wind did a good deal of damage. That much we expected.",
+  "dir": "[measured, trying to stay calm] The wind did a good deal of damage. That much we expected."
  },
  "c1_find-1": {
-  "d": 5.72,
+  "d": 8.12,
   "p": 0.06,
-  "h": "02615d44",
-  "t": "The tents are down. The aeroplane shelter is torn open. From the inside."
+  "h": "33877bb7",
+  "t": "The tents are down. The aeroplane shelter is torn open. From the inside.",
+  "dir": "[uneasy] The tents are down. The aeroplane shelter is torn open. [pause] From the inside."
  },
  "c1_find-2": {
-  "d": 2.38,
+  "d": 3.4,
   "p": 0.06,
-  "h": "4998542f",
-  "t": "The dogs are dead. All of them."
+  "h": "5db877e3",
+  "t": "The dogs are dead. All of them.",
+  "dir": "[shaken, quietly] The dogs are dead. [pause] All of them."
  },
  "c1_dogs-0": {
-  "d": 4.41,
+  "d": 3.63,
   "p": 0.06,
-  "h": "d39ceded",
-  "t": "I'm not certain anything killed them, in the ordinary sense."
+  "h": "d56c6791",
+  "t": "I'm not certain anything killed them, in the ordinary sense.",
+  "dir": "[hesitant, disturbed] I'm not certain anything killed them, in the ordinary sense."
  },
  "c1_dogs-1": {
-  "d": 5.17,
+  "d": 5.49,
   "p": 0.06,
-  "h": "1dc6079a",
-  "t": "They are not as we left them. Someone has been careful with them."
+  "h": "c7c1ced5",
+  "t": "They are not as we left them. Someone has been careful with them.",
+  "dir": "[unsettled, slowly] They are not as we left them. Someone has been careful with them."
  },
  "c1_dogs-2": {
-  "d": 2.19,
+  "d": 2.74,
   "p": 0.06,
-  "h": "fb99edda",
-  "t": "As one is careful in a laboratory."
+  "h": "43b5d44d",
+  "t": "As one is careful in a laboratory.",
+  "dir": "[barely above a whisper] As one is careful in a laboratory."
  },
  "c1_men-0": {
-  "d": 3.27,
+  "d": 4.36,
   "p": 0.06,
-  "h": "8cb61704",
-  "t": "Eleven bodies. I've counted twice."
+  "h": "95143eb3",
+  "t": "Eleven bodies. I've counted twice.",
+  "dir": "[hollow, numb] Eleven bodies. [swallows] I've counted twice."
  },
  "c1_men-1": {
-  "d": 2.66,
+  "d": 4.68,
   "p": 0.06,
-  "h": "d5616872",
-  "t": "Gedney isn't among them. Neither is one of the dogs."
+  "h": "c7f178eb",
+  "t": "Gedney isn't among them. Neither is one of the dogs.",
+  "dir": "[troubled] Gedney isn't among them. Neither is one of the dogs."
  },
  "c1_06-0": {
-  "d": 4.41,
+  "d": 3.71,
   "p": 0.06,
-  "h": "bc86278b",
-  "t": "Lake's specimens are gone too. The ones from the cave."
+  "h": "ba207f25",
+  "t": "Lake's specimens are gone too. The ones from the cave.",
+  "dir": "[uneasy] Lake's specimens are gone too. The ones from the cave."
  },
  "c1_06-1": {
   "d": 6.03,
   "p": 0.06,
-  "h": "33cfe557",
-  "t": "He wired us about them last week. Fourteen of them. Barrel-shaped, eight feet long."
+  "h": "9db0c87f",
+  "t": "He wired us about them last week. Fourteen of them. Barrel-shaped, eight feet long.",
+  "dir": "[remembering, quietly] He wired us about them last week. Fourteen of them. Barrel-shaped, eight feet long."
  },
  "c1_06-2": {
-  "d": 1.78,
+  "d": 1.88,
   "p": 0.06,
-  "h": "3c4da84d",
-  "t": "He thought they were fossils."
+  "h": "fbf1f48f",
+  "t": "He thought they were fossils.",
+  "dir": "[bitter, sad] He thought they were fossils."
  },
  "c1_07a-0": {
-  "d": 4.47,
-  "p": 0.06,
-  "h": "e73273b4",
-  "t": "Some are missing. Six are buried, in the snow past the drill."
- },
- "c1_07a-1": {
   "d": 5.07,
   "p": 0.06,
-  "h": "f2c7a9d1",
-  "t": "The graves are shaped like five-pointed stars. Very neat."
+  "h": "923b2b92",
+  "t": "Some are missing. Six are buried, in the snow past the drill.",
+  "dir": "[unsettled] Some are missing. Six are buried, in the snow past the drill."
+ },
+ "c1_07a-1": {
+  "d": 5.88,
+  "p": 0.06,
+  "h": "1e796aa7",
+  "t": "The graves are shaped like five-pointed stars. Very neat.",
+  "dir": "[disturbed, slowly] The graves are shaped like five-pointed stars. [pause] Very neat."
  },
  "c1_07a-2": {
-  "d": 2.06,
+  "d": 2.12,
   "p": 0.06,
-  "h": "acaa0ddf",
-  "t": "Too neat, Danforth says."
+  "h": "4aeea274",
+  "t": "Too neat, Danforth says.",
+  "dir": "[uneasy, quietly] Too neat, Danforth says."
  },
  "c1_07b-0": {
-  "d": 3.92,
+  "d": 2.59,
   "p": 0.06,
-  "h": "811d8129",
-  "t": "By the drill. Looking at the graves."
+  "h": "4b94ffa3",
+  "t": "By the drill. Looking at the graves.",
+  "dir": "[worried, lowering his voice] By the drill. Looking at the graves."
  },
  "c1_07b-1": {
-  "d": 4.36,
+  "d": 4.21,
   "p": 0.06,
-  "h": "600b9cae",
-  "t": "Six mounds in the snow, shaped like five-pointed stars."
+  "h": "81963937",
+  "t": "Six mounds in the snow, shaped like five-pointed stars.",
+  "dir": "[unsettled] Six mounds in the snow, shaped like five-pointed stars."
  },
  "c1_07b-2": {
-  "d": 2.06,
+  "d": 2.19,
   "p": 0.06,
-  "h": "5a4e99aa",
-  "t": "He hasn't moved for ten minutes."
+  "h": "08ce7c3e",
+  "t": "He hasn't moved for ten minutes.",
+  "dir": "[anxious] He hasn't moved for ten minutes."
  },
  "c1_08-0": {
-  "d": 3.21,
+  "d": 3.32,
   "p": 0.06,
-  "h": "54097c75",
-  "t": "Danforth wants to search Lake's tent for his notebook."
+  "h": "abdd752d",
+  "t": "Danforth wants to search Lake's tent for his notebook.",
+  "dir": "[reluctant] Danforth wants to search Lake's tent for his notebook."
  },
  "c1_08-1": {
-  "d": 3.53,
+  "d": 3.24,
   "p": 0.06,
-  "h": "5ebdea5a",
-  "t": "I want to get back in the air before the light goes."
+  "h": "1b782cde",
+  "t": "I want to get back in the air before the light goes.",
+  "dir": "[urgent, firm] I want to get back in the air before the light goes."
  },
  "c1_08-2": {
-  "d": 1.02,
+  "d": 1.31,
   "p": 0.06,
-  "h": "6e8dd434",
-  "t": "What do you say?"
+  "h": "08cf6b94",
+  "t": "What do you say?",
+  "dir": "[uncertain] What do you say?"
  },
  "c1_09a-0": {
-  "d": 2.93,
+  "d": 3.63,
   "p": 0.06,
-  "h": "a2499a7f",
-  "t": "Very well. Give me a few minutes. Stay on the frequency."
+  "h": "95331f38",
+  "t": "Very well. Give me a few minutes. Stay on the frequency.",
+  "dir": "[resigned] Very well. Give me a few minutes. Stay on the frequency."
  },
  "c1_09f-1": {
   "d": 3.16,
