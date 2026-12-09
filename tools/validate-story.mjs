@@ -90,6 +90,17 @@ for (const e of ENDING_ORDER) if (!used.has(e)) errors.push(`ending "${e}" is ne
       if (!existsSync(new URL(`../audio/voice/${k}.mp3`, import.meta.url))) errors.push(`voice ${k}: listed but the mp3 is missing`);
     }
   }
+  const dirFile = new URL('../audio/voice/directions.json', import.meta.url);
+  if (existsSync(dirFile)) {
+    for (const [k, v] of Object.entries(JSON.parse(readFileSync(dirFile, 'utf8')))) {
+      if (k.startsWith('_')) continue;
+      const m = k.match(/^(.*)-(\d+)$/);
+      const l = m && NODES[m[1]] && (NODES[m[1]].lines || [])[+m[2]];
+      const plain = v.replace(/\[[^\]]*\]\s*/g, '').replace(/\s+/g, ' ').trim();
+      if (!l) warnings.push(`direction ${k}: no such line any more`);
+      else if (plain !== l.text) warnings.push(`direction ${k}: words differ from the story line ("${l.text}")`);
+    }
+  }
 }
 
 const lineCount = ids.reduce((s, id) => s + (NODES[id].lines || []).length, 0);

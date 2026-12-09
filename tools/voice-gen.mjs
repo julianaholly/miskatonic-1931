@@ -13,8 +13,12 @@ import { NODES } from '../src/story/act1.js';
 import { radioFilter } from './radio-filter.mjs';
 
 const VOICE_ID = '8mzjph6g2Ps3CDud5zDb'; // "Dyer 1931": designed with ElevenLabs Voice Design (1930s New England professor)
-const MODEL = 'eleven_multilingual_v2';
-const SETTINGS = { stability: 0.4, similarity_boost: 0.75 };
+// v3 is the expressive model: it acts on [audio tags] such as [frightened] or [exhales shakily].
+const MODEL = 'eleven_v3';
+const SETTINGS = { stability: 0.5, similarity_boost: 0.75 }; // v3 stability: 0 creative, 0.5 natural, 1 robust
+// Acting directions: audio/voice/directions.json { key: line with [tags] }. Lines without one are read plainly.
+const directionsFile = new URL('../audio/voice/directions.json', import.meta.url);
+const DIRECTIONS = existsSync(directionsFile) ? JSON.parse(readFileSync(directionsFile, 'utf8')) : {};
 const STRENGTH = 'voice'; // the game adds the continuous radio static underneath (sfx.bed)
 
 const root = new URL('..', import.meta.url).pathname;
@@ -43,8 +47,10 @@ const duration = (f) => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-sho
 
 async function speak(text, previous, next, out) {
   const body = { text, model_id: MODEL, voice_settings: SETTINGS };
-  if (previous) body.previous_text = previous; // keeps the delivery consistent from line to line
-  if (next) body.next_text = next;
+  if (MODEL !== 'eleven_v3') { // v3 does not take neighbouring lines; v2 uses them to keep the delivery consistent
+    if (previous) body.previous_text = previous;
+    if (next) body.next_text = next;
+  }
   for (let attempt = 1; attempt <= 4; attempt++) {
     const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${VOICE_ID}?output_format=mp3_44100_128`, {
       method: 'POST', headers: { 'xi-api-key': key, 'Content-Type': 'application/json' }, body: JSON.stringify(body),
@@ -66,14 +72,16 @@ for (const [id, n] of Object.entries(NODES)) {
     if (l.from !== 'dyer') continue;
     const k = `${id}-${i}`;
     const out = dir + k + '.mp3';
-    if (!force.has(k) && index[k] && index[k].t === l.text && existsSync(out)) { kept++; continue; }
+    const said = DIRECTIONS[k] || l.text; // the line with its acting direction, if it has one
+    const current = index[k] && index[k].t === l.text && (index[k].dir || '') === (DIRECTIONS[k] || '') && existsSync(out);
+    if (!force.has(k) && current) { kept++; continue; }
     const prev = lines.slice(0, i).reverse().find((x) => x.from === 'dyer');
     const next = lines.slice(i + 1).find((x) => x.from === 'dyer');
     const raw = rawDir + k + '.mp3';
-    if (force.has(k) || !existsSync(raw) || !index[k] || index[k].t !== l.text) await speak(l.text, prev && prev.text, next && next.text, raw);
+    if (force.has(k) || !existsSync(raw) || !current) await speak(said, prev && prev.text, next && next.text, raw);
     const pad = radioFilter(raw, out, STRENGTH, seedOf(k));
     const h = createHash('md5').update(readFileSync(out)).digest('hex').slice(0, 8); // fingerprint: busts phone caches
-    index[k] = { d: Math.round(duration(out) * 100) / 100, p: pad, h, t: l.text }; // p: seconds before and after the voice
+    index[k] = { d: Math.round(duration(out) * 100) / 100, p: pad, h, t: l.text, ...(DIRECTIONS[k] ? { dir: DIRECTIONS[k] } : {}) }; // p: seconds before and after the voice
     writeFileSync(indexFile, JSON.stringify(index, null, 1) + '\n');
     made++;
     process.stdout.write(`${k} `);
