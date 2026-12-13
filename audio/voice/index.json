@@ -245,123 +245,143 @@
   "dir": "[resigned] Very well. Give me a few minutes. Stay on the frequency."
  },
  "c1_09f-1": {
-  "d": 3.16,
+  "d": 3.71,
   "p": 0.06,
-  "h": "7a18f846",
-  "t": "Found it. Lake's field book, frozen to his cot."
+  "h": "5b849125",
+  "t": "Found it. Lake's field book, frozen to his cot.",
+  "dir": "[breathless] Found it. Lake's field book, frozen to his cot."
  },
  "c1_09f-2": {
-  "d": 5.9,
+  "d": 6.92,
   "p": 0.06,
-  "h": "230456d5",
-  "t": "His last pages are sketches. A barrel shape, ridged, with wings folded like a fan."
+  "h": "1e328be1",
+  "t": "His last pages are sketches. A barrel shape, ridged, with wings folded like a fan.",
+  "dir": "[reading, unnerved] His last pages are sketches. A barrel shape, ridged, with wings folded like a fan."
  },
  "c1_09f-3": {
-  "d": 1.78,
+  "d": 3.16,
   "p": 0.06,
-  "h": "1381247b",
-  "t": "He writes that they were not fossils."
+  "h": "1085e318",
+  "t": "He writes that they were not fossils.",
+  "dir": "[quietly, disturbed] He writes that they were not fossils."
  },
  "c1_09f-4": {
-  "d": 1.96,
+  "d": 2.59,
   "p": 0.06,
-  "h": "9e92479a",
-  "t": "He writes that one of them moved."
+  "h": "db804e71",
+  "t": "He writes that one of them moved.",
+  "dir": "[frightened, hushed] He writes that one of them moved."
  },
  "c1_09b-0": {
-  "d": 3.11,
+  "d": 3.32,
   "p": 0.06,
-  "h": "f4b291d0",
-  "t": "Agreed. I'll pull Danforth away from the graves."
+  "h": "9ba20168",
+  "t": "Agreed. I'll pull Danforth away from the graves.",
+  "dir": "[relieved, decisive] Agreed. I'll pull Danforth away from the graves."
  },
  "c1_09b-1": {
-  "d": 1.83,
+  "d": 2.27,
   "p": 0.06,
-  "h": "e207e6c9",
-  "t": "He keeps asking who dug them."
+  "h": "8045e4ec",
+  "t": "He keeps asking who dug them.",
+  "dir": "[worried, quietly] He keeps asking who dug them."
  },
  "c1_10-0": {
-  "d": 2.32,
+  "d": 3.55,
   "p": 0.06,
-  "h": "64ad3140",
-  "t": "Base. One more thing."
+  "h": "000f362e",
+  "t": "Base. One more thing.",
+  "dir": "[hesitant] Base. [pause] One more thing."
  },
  "c1_10-1": {
   "d": 3.94,
   "p": 0.06,
-  "h": "87be6ed9",
-  "t": "There are sledge tracks going west. Toward the range. Fresh ones."
+  "h": "ae2294f7",
+  "t": "There are sledge tracks going west. Toward the range. Fresh ones.",
+  "dir": "[alert, tense] There are sledge tracks going west. Toward the range. Fresh ones."
  },
  "c1_10-2": {
-  "d": 4.52,
+  "d": 5.72,
   "p": 0.06,
-  "h": "51782e29",
-  "t": "Someone took a sledge and a dog over the pass. It may be Gedney."
+  "h": "b3ea7b60",
+  "t": "Someone took a sledge and a dog over the pass. It may be Gedney.",
+  "dir": "[cautiously hopeful] Someone took a sledge and a dog over the pass. It may be Gedney."
  },
  "c1_11a-0": {
-  "d": 2.8,
+  "d": 1.88,
   "p": 0.06,
-  "h": "dbdde250",
-  "t": "That's what I hoped you'd say."
+  "h": "5a67e2c6",
+  "t": "That's what I hoped you'd say.",
+  "dir": "[grateful, resolved] That's what I hoped you'd say."
  },
  "c1_11a-1": {
-  "d": 5.2,
+  "d": 4.6,
   "p": 0.06,
-  "h": "e7db0da8",
-  "t": "Lake measured those peaks. Thirty thousand feet, some of them."
+  "h": "8eb84ac8",
+  "t": "Lake measured those peaks. Thirty thousand feet, some of them.",
+  "dir": "[awed, uneasy] Lake measured those peaks. Thirty thousand feet, some of them."
  },
  "c1_11a-2": {
-  "d": 2.74,
+  "d": 2.93,
   "p": 0.06,
-  "h": "692f3696",
-  "t": "We'll need every foot of ceiling the plane has."
+  "h": "c7e98e85",
+  "t": "We'll need every foot of ceiling the plane has.",
+  "dir": "[determined] We'll need every foot of ceiling the plane has."
  },
  "c1_11b-0": {
-  "d": 1.07,
+  "d": 2.66,
   "p": 0.06,
-  "h": "5dac6e14",
-  "t": "I hear you. I do."
+  "h": "c4121ff0",
+  "t": "I hear you. I do.",
+  "dir": "[gently, conceding] I hear you. I do."
  },
  "c1_11b-1": {
-  "d": 3.03,
+  "d": 3.71,
   "p": 0.06,
-  "h": "c0f18cd8",
-  "t": "But if he's out there, he has a day of rations at most."
+  "h": "9dcc53a7",
+  "t": "But if he's out there, he has a day of rations at most.",
+  "dir": "[earnest, pressing] But if he's out there, he has a day of rations at most."
  },
  "c1_11b-2": {
-  "d": 3.81,
+  "d": 4.44,
   "p": 0.06,
-  "h": "f7fbc8b9",
-  "t": "We'll look, and turn back at the first sign of trouble. You have my word."
+  "h": "0d95df52",
+  "t": "We'll look, and turn back at the first sign of trouble. You have my word.",
+  "dir": "[sincere, firm] We'll look, and turn back at the first sign of trouble. You have my word."
  },
  "c1_12-0": {
-  "d": 4.23,
+  "d": 3.63,
   "p": 0.06,
-  "h": "8b6b274e",
-  "t": "Before we go. Is there anything I should take from the camp?"
+  "h": "776d921b",
+  "t": "Before we go. Is there anything I should take from the camp?",
+  "dir": "[practical, tired] Before we go. Is there anything I should take from the camp?"
  },
  "c1_12-1": {
-  "d": 2.09,
+  "d": 2.19,
   "p": 0.06,
-  "h": "70e1c1f6",
-  "t": "We have room for one more crate."
+  "h": "fd1f9c1d",
+  "t": "We have room for one more crate.",
+  "dir": "[practical] We have room for one more crate."
  },
  "c1_13-0": {
-  "d": 2.9,
+  "d": 2.51,
   "p": 0.06,
-  "h": "2670d06b",
-  "t": "Done. Danforth's lashing it down."
+  "h": "ec5eeecb",
+  "t": "Done. Danforth's lashing it down.",
+  "dir": "[brisk] Done. Danforth's lashing it down."
  },
  "c1_13-1": {
-  "d": 3.4,
+  "d": 4.13,
   "p": 0.06,
-  "h": "71f5a8e1",
-  "t": "Fuelling now. It's slow work at forty below."
+  "h": "a9a8a65d",
+  "t": "Fuelling now. It's slow work at forty below.",
+  "dir": "[weary, wry] Fuelling now. It's slow work at forty below."
  },
  "c1_13-2": {
-  "d": 1.65,
+  "d": 2.19,
   "p": 0.06,
-  "h": "9d75153a",
-  "t": "I'll call you when we're airborne."
+  "h": "040700a2",
+  "t": "I'll call you when we're airborne.",
+  "dir": "[warmly, a little relieved] I'll call you when we're airborne."
  }
 }
