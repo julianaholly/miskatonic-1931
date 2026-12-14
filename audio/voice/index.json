@@ -2,386 +2,1100 @@
  "c1_start-1": {
   "d": 1.72,
   "p": 0.06,
-  "h": "c60b84c1",
+  "h": "1fa56a4e",
   "t": "Is this set working?",
   "dir": "[desperate, voice cracking] Is this set working?"
  },
  "c1_start-2": {
   "d": 2.35,
   "p": 0.06,
-  "h": "2cd807a9",
+  "h": "61eab01d",
   "t": "Can anyone read me? Anyone at all?",
   "dir": "[urgent] Can anyone read me? [pleading] Anyone at all?"
  },
  "c1_who-0": {
-  "d": 5.41,
+  "d": 5.04,
   "p": 0.06,
-  "h": "827e0008",
+  "h": "ff75cdf5",
   "t": "Thank God. Two hours on this key and nothing but static.",
   "dir": "[relieved, near tears] Thank God. [exhales shakily] Two hours on this key and nothing but static."
  },
  "c1_who-1": {
   "d": 6.35,
   "p": 0.06,
-  "h": "50823f71",
+  "h": "d2a9b512",
   "t": "Who is— forgive me. Yes. Of course you would ask that.",
   "dir": "[flustered] Who is— [catches himself] forgive me. Yes. [weary laugh] Of course you would ask that."
  },
  "c1_read-0": {
   "d": 5.56,
   "p": 0.06,
-  "h": "b45e407e",
+  "h": "4d7782cb",
   "t": "Thank God. Two hours on this key and nothing but static.",
   "dir": "[relieved, near tears] Thank God. [exhales shakily] Two hours on this key and nothing but static."
  },
  "c1_what-0": {
   "d": 1.88,
   "p": 0.06,
-  "h": "6308104e",
+  "h": "eef281c5",
   "t": "I hardly know where to begin.",
   "dir": "[overwhelmed, quietly] I hardly know where to begin."
  },
  "c1_what-1": {
   "d": 3.63,
   "p": 0.06,
-  "h": "42963455",
+  "h": "8e7adc67",
   "t": "Forgive me. I should have begun with who I am.",
   "dir": "[collecting himself] Forgive me. I should have begun with who I am."
  },
  "c1_intro-0": {
   "d": 4.21,
   "p": 0.06,
-  "h": "1decf2da",
+  "h": "8637a936",
   "t": "Dyer. William Dyer. Miskatonic University. Geology.",
   "dir": "[formal, steadying himself] Dyer. William Dyer. Miskatonic University. Geology."
  },
  "c1_intro-1": {
   "d": 3.16,
   "p": 0.06,
-  "h": "db98ea0b",
+  "h": "3ce0a7b1",
   "t": "You're the base camp operator? McMurdo Sound?",
   "dir": "[hopeful] You're the base camp operator? McMurdo Sound?"
  },
  "c1_where-0": {
   "d": 4.02,
   "p": 0.06,
-  "h": "0c9df1bf",
+  "h": "ec75963d",
   "t": "Lake's advance camp. Four hundred miles south-west of you.",
   "dir": "[matter-of-fact] Lake's advance camp. Four hundred miles south-west of you."
  },
  "c1_where-1": {
   "d": 4.28,
   "p": 0.06,
-  "h": "0e9224f7",
+  "h": "a0d6ecb8",
   "t": "Lake stopped answering yesterday. Danforth and I flew out to see why.",
   "dir": "[grave] Lake stopped answering yesterday. Danforth and I flew out to see why."
  },
  "c1_where-2": {
   "d": 4.36,
   "p": 0.06,
-  "h": "663fdf3e",
+  "h": "7feb0dd8",
   "t": "Danforth is one of my students. He's with me.",
   "dir": "[softer, protective] Danforth is one of my students. He's with me."
  },
  "c1_safe-0": {
   "d": 4.83,
   "p": 0.06,
-  "h": "41d3a430",
+  "h": "5ca88967",
   "t": "For the moment. Cold, and shaken.",
   "dir": "[tired] For the moment. [shivering] Cold, and shaken."
  },
  "c1_safe-1": {
   "d": 5.22,
   "p": 0.06,
-  "h": "7d30c111",
+  "h": "1b4cc080",
   "t": "I'll tell you what we found, but I want it on record. Are you logging this?",
   "dir": "[serious, deliberate] I'll tell you what we found, but I want it on record. Are you logging this?"
  },
  "c1_find-0": {
   "d": 3.47,
   "p": 0.06,
-  "h": "45769a91",
+  "h": "29360e96",
   "t": "The wind did a good deal of damage. That much we expected.",
   "dir": "[measured, trying to stay calm] The wind did a good deal of damage. That much we expected."
  },
  "c1_find-1": {
-  "d": 8.12,
+  "d": 7.24,
   "p": 0.06,
-  "h": "33877bb7",
+  "h": "94f9cb1f",
   "t": "The tents are down. The aeroplane shelter is torn open. From the inside.",
   "dir": "[uneasy] The tents are down. The aeroplane shelter is torn open. [pause] From the inside."
  },
  "c1_find-2": {
-  "d": 3.4,
+  "d": 3.03,
   "p": 0.06,
-  "h": "5db877e3",
+  "h": "77c114d7",
   "t": "The dogs are dead. All of them.",
   "dir": "[shaken, quietly] The dogs are dead. [pause] All of them."
  },
  "c1_dogs-0": {
   "d": 3.63,
   "p": 0.06,
-  "h": "d56c6791",
+  "h": "65ca3a2c",
   "t": "I'm not certain anything killed them, in the ordinary sense.",
   "dir": "[hesitant, disturbed] I'm not certain anything killed them, in the ordinary sense."
  },
  "c1_dogs-1": {
   "d": 5.49,
   "p": 0.06,
-  "h": "c7c1ced5",
+  "h": "a909aa0a",
   "t": "They are not as we left them. Someone has been careful with them.",
   "dir": "[unsettled, slowly] They are not as we left them. Someone has been careful with them."
  },
  "c1_dogs-2": {
   "d": 2.74,
   "p": 0.06,
-  "h": "43b5d44d",
+  "h": "ea6a74a2",
   "t": "As one is careful in a laboratory.",
   "dir": "[barely above a whisper] As one is careful in a laboratory."
  },
  "c1_men-0": {
   "d": 4.36,
   "p": 0.06,
-  "h": "95143eb3",
+  "h": "531b475c",
   "t": "Eleven bodies. I've counted twice.",
   "dir": "[hollow, numb] Eleven bodies. [swallows] I've counted twice."
  },
  "c1_men-1": {
   "d": 4.68,
   "p": 0.06,
-  "h": "c7f178eb",
+  "h": "7900c1a6",
   "t": "Gedney isn't among them. Neither is one of the dogs.",
   "dir": "[troubled] Gedney isn't among them. Neither is one of the dogs."
  },
  "c1_06-0": {
   "d": 3.71,
   "p": 0.06,
-  "h": "ba207f25",
+  "h": "5b6473ae",
   "t": "Lake's specimens are gone too. The ones from the cave.",
   "dir": "[uneasy] Lake's specimens are gone too. The ones from the cave."
  },
  "c1_06-1": {
   "d": 6.03,
   "p": 0.06,
-  "h": "9db0c87f",
+  "h": "2f855c6e",
   "t": "He wired us about them last week. Fourteen of them. Barrel-shaped, eight feet long.",
   "dir": "[remembering, quietly] He wired us about them last week. Fourteen of them. Barrel-shaped, eight feet long."
  },
  "c1_06-2": {
   "d": 1.88,
   "p": 0.06,
-  "h": "fbf1f48f",
+  "h": "25510d7b",
   "t": "He thought they were fossils.",
   "dir": "[bitter, sad] He thought they were fossils."
  },
  "c1_07a-0": {
   "d": 5.07,
   "p": 0.06,
-  "h": "923b2b92",
+  "h": "8a28e389",
   "t": "Some are missing. Six are buried, in the snow past the drill.",
   "dir": "[unsettled] Some are missing. Six are buried, in the snow past the drill."
  },
  "c1_07a-1": {
-  "d": 5.88,
+  "d": 5.2,
   "p": 0.06,
-  "h": "1e796aa7",
+  "h": "0d7e005c",
   "t": "The graves are shaped like five-pointed stars. Very neat.",
   "dir": "[disturbed, slowly] The graves are shaped like five-pointed stars. [pause] Very neat."
  },
  "c1_07a-2": {
   "d": 2.12,
   "p": 0.06,
-  "h": "4aeea274",
+  "h": "615d4252",
   "t": "Too neat, Danforth says.",
   "dir": "[uneasy, quietly] Too neat, Danforth says."
  },
  "c1_07b-0": {
   "d": 2.59,
   "p": 0.06,
-  "h": "4b94ffa3",
+  "h": "d9a99fc7",
   "t": "By the drill. Looking at the graves.",
   "dir": "[worried, lowering his voice] By the drill. Looking at the graves."
  },
  "c1_07b-1": {
   "d": 4.21,
   "p": 0.06,
-  "h": "81963937",
+  "h": "1df3c67c",
   "t": "Six mounds in the snow, shaped like five-pointed stars.",
   "dir": "[unsettled] Six mounds in the snow, shaped like five-pointed stars."
  },
  "c1_07b-2": {
   "d": 2.19,
   "p": 0.06,
-  "h": "08ce7c3e",
+  "h": "7c410e04",
   "t": "He hasn't moved for ten minutes.",
   "dir": "[anxious] He hasn't moved for ten minutes."
  },
  "c1_08-0": {
   "d": 3.32,
   "p": 0.06,
-  "h": "abdd752d",
+  "h": "4826a893",
   "t": "Danforth wants to search Lake's tent for his notebook.",
   "dir": "[reluctant] Danforth wants to search Lake's tent for his notebook."
  },
  "c1_08-1": {
   "d": 3.24,
   "p": 0.06,
-  "h": "1b782cde",
+  "h": "5e84c1a8",
   "t": "I want to get back in the air before the light goes.",
   "dir": "[urgent, firm] I want to get back in the air before the light goes."
  },
  "c1_08-2": {
   "d": 1.31,
   "p": 0.06,
-  "h": "08cf6b94",
+  "h": "7909dc51",
   "t": "What do you say?",
   "dir": "[uncertain] What do you say?"
  },
  "c1_09a-0": {
   "d": 3.63,
   "p": 0.06,
-  "h": "95331f38",
+  "h": "59e8d121",
   "t": "Very well. Give me a few minutes. Stay on the frequency.",
   "dir": "[resigned] Very well. Give me a few minutes. Stay on the frequency."
  },
  "c1_09f-1": {
   "d": 3.71,
   "p": 0.06,
-  "h": "5b849125",
+  "h": "65e50db3",
   "t": "Found it. Lake's field book, frozen to his cot.",
   "dir": "[breathless] Found it. Lake's field book, frozen to his cot."
  },
  "c1_09f-2": {
   "d": 6.92,
   "p": 0.06,
-  "h": "1e328be1",
+  "h": "ae7644b9",
   "t": "His last pages are sketches. A barrel shape, ridged, with wings folded like a fan.",
   "dir": "[reading, unnerved] His last pages are sketches. A barrel shape, ridged, with wings folded like a fan."
  },
  "c1_09f-3": {
   "d": 3.16,
   "p": 0.06,
-  "h": "1085e318",
+  "h": "88a16515",
   "t": "He writes that they were not fossils.",
   "dir": "[quietly, disturbed] He writes that they were not fossils."
  },
  "c1_09f-4": {
   "d": 2.59,
   "p": 0.06,
-  "h": "db804e71",
+  "h": "dfd5ee04",
   "t": "He writes that one of them moved.",
   "dir": "[frightened, hushed] He writes that one of them moved."
  },
  "c1_09b-0": {
   "d": 3.32,
   "p": 0.06,
-  "h": "9ba20168",
+  "h": "29c056f0",
   "t": "Agreed. I'll pull Danforth away from the graves.",
   "dir": "[relieved, decisive] Agreed. I'll pull Danforth away from the graves."
  },
  "c1_09b-1": {
   "d": 2.27,
   "p": 0.06,
-  "h": "8045e4ec",
+  "h": "ba23fc70",
   "t": "He keeps asking who dug them.",
   "dir": "[worried, quietly] He keeps asking who dug them."
  },
  "c1_10-0": {
-  "d": 3.55,
+  "d": 2.56,
   "p": 0.06,
-  "h": "000f362e",
+  "h": "3def3c6f",
   "t": "Base. One more thing.",
   "dir": "[hesitant] Base. [pause] One more thing."
  },
  "c1_10-1": {
   "d": 3.94,
   "p": 0.06,
-  "h": "ae2294f7",
+  "h": "7a34cad4",
   "t": "There are sledge tracks going west. Toward the range. Fresh ones.",
   "dir": "[alert, tense] There are sledge tracks going west. Toward the range. Fresh ones."
  },
  "c1_10-2": {
   "d": 5.72,
   "p": 0.06,
-  "h": "b3ea7b60",
+  "h": "55e635ae",
   "t": "Someone took a sledge and a dog over the pass. It may be Gedney.",
   "dir": "[cautiously hopeful] Someone took a sledge and a dog over the pass. It may be Gedney."
  },
  "c1_11a-0": {
   "d": 1.88,
   "p": 0.06,
-  "h": "5a67e2c6",
+  "h": "444e2ea3",
   "t": "That's what I hoped you'd say.",
   "dir": "[grateful, resolved] That's what I hoped you'd say."
  },
  "c1_11a-1": {
   "d": 4.6,
   "p": 0.06,
-  "h": "8eb84ac8",
+  "h": "ecb790ce",
   "t": "Lake measured those peaks. Thirty thousand feet, some of them.",
   "dir": "[awed, uneasy] Lake measured those peaks. Thirty thousand feet, some of them."
  },
  "c1_11a-2": {
   "d": 2.93,
   "p": 0.06,
-  "h": "c7e98e85",
+  "h": "6b8e5bbb",
   "t": "We'll need every foot of ceiling the plane has.",
   "dir": "[determined] We'll need every foot of ceiling the plane has."
  },
  "c1_11b-0": {
   "d": 2.66,
   "p": 0.06,
-  "h": "c4121ff0",
+  "h": "05780b1a",
   "t": "I hear you. I do.",
   "dir": "[gently, conceding] I hear you. I do."
  },
  "c1_11b-1": {
   "d": 3.71,
   "p": 0.06,
-  "h": "9dcc53a7",
+  "h": "0850dced",
   "t": "But if he's out there, he has a day of rations at most.",
   "dir": "[earnest, pressing] But if he's out there, he has a day of rations at most."
  },
  "c1_11b-2": {
   "d": 4.44,
   "p": 0.06,
-  "h": "0d95df52",
+  "h": "c1e2950f",
   "t": "We'll look, and turn back at the first sign of trouble. You have my word.",
   "dir": "[sincere, firm] We'll look, and turn back at the first sign of trouble. You have my word."
  },
  "c1_12-0": {
   "d": 3.63,
   "p": 0.06,
-  "h": "776d921b",
+  "h": "b57a9fe1",
   "t": "Before we go. Is there anything I should take from the camp?",
   "dir": "[practical, tired] Before we go. Is there anything I should take from the camp?"
  },
  "c1_12-1": {
   "d": 2.19,
   "p": 0.06,
-  "h": "fd1f9c1d",
+  "h": "910a7ec9",
   "t": "We have room for one more crate.",
   "dir": "[practical] We have room for one more crate."
  },
  "c1_13-0": {
   "d": 2.51,
   "p": 0.06,
-  "h": "ec5eeecb",
+  "h": "d5d01c97",
   "t": "Done. Danforth's lashing it down.",
   "dir": "[brisk] Done. Danforth's lashing it down."
  },
  "c1_13-1": {
   "d": 4.13,
   "p": 0.06,
-  "h": "a9a8a65d",
+  "h": "83fb5513",
   "t": "Fuelling now. It's slow work at forty below.",
   "dir": "[weary, wry] Fuelling now. It's slow work at forty below."
  },
  "c1_13-2": {
   "d": 2.19,
   "p": 0.06,
-  "h": "040700a2",
+  "h": "c31a2d78",
   "t": "I'll call you when we're airborne.",
   "dir": "[warmly, a little relieved] I'll call you when we're airborne."
+ },
+ "c2_start-1": {
+  "d": 5.41,
+  "p": 0.06,
+  "h": "164d207c",
+  "t": "Airborne. Twenty-one thousand feet and climbing.",
+  "dir": "[over engine noise, steady] Airborne. Twenty-one thousand feet and climbing."
+ },
+ "c2_start-2": {
+  "d": 3.32,
+  "p": 0.06,
+  "h": "b4a754de",
+  "t": "Danforth is navigating. He's very quiet.",
+  "dir": "[lower, a little worried] Danforth is navigating. He's very quiet."
+ },
+ "c2_start-3": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "703a93ee",
+  "t": "The range is ahead. I've never seen anything like it.",
+  "dir": "[awed, breathless] The range is ahead. I've never seen anything like it."
+ },
+ "c2_02a-0": {
+  "d": 7.39,
+  "p": 0.06,
+  "h": "11f7e64a",
+  "t": "Black rock, mostly bare. Snow only in the hollows.",
+  "dir": "[describing slowly, awed] Black rock, mostly bare. Snow only in the hollows."
+ },
+ "c2_02a-1": {
+  "d": 6.92,
+  "p": 0.06,
+  "h": "59d78832",
+  "t": "And on the summits... cubes. Square blocks, standing on the peaks.",
+  "dir": "[puzzled, unsettled] And on the summits... cubes. Square blocks, standing on the peaks."
+ },
+ "c2_02a-2": {
+  "d": 3.94,
+  "p": 0.06,
+  "h": "c49636e5",
+  "t": "Danforth says it's frost. He says it twice.",
+  "dir": "[uneasy, dry] Danforth says it's frost. [pause] He says it twice."
+ },
+ "c2_02b-0": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "11c34f2b",
+  "t": "Coughing. The cold does that. It'll hold.",
+  "dir": "[strained, reassuring himself] Coughing. The cold does that. It'll hold."
+ },
+ "c2_02b-1": {
+  "d": 4.44,
+  "p": 0.06,
+  "h": "1db09b6b",
+  "t": "Danforth says there are shapes on the summits. Square ones.",
+  "dir": "[uneasy] Danforth says there are shapes on the summits. Square ones."
+ },
+ "c2_03-0": {
+  "d": 3.79,
+  "p": 0.06,
+  "h": "8c110ced",
+  "t": "Climbing for the pass now. Twenty-three thousand.",
+  "dir": "[focused, tense] Climbing for the pass now. Twenty-three thousand."
+ },
+ "c2_03-1": {
+  "d": 5.17,
+  "p": 0.06,
+  "h": "30172663",
+  "t": "The air is thin. Danforth's breathing through his scarf.",
+  "dir": "[short of breath] The air is thin. Danforth's breathing through his scarf."
+ },
+ "c2_03-2": {
+  "d": 4.91,
+  "p": 0.06,
+  "h": "4c2eebd8",
+  "t": "There is a mirage over the pass. A city in the air, upside down.",
+  "dir": "[wonder turning to unease] There is a mirage over the pass. A city in the air, upside down."
+ },
+ "c2_04a-0": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "0b9241ce",
+  "t": "Yes. Of course it is. Refracted light.",
+  "dir": "[too quickly, reassuring himself] Yes. Of course it is. Refracted light."
+ },
+ "c2_04a-1": {
+  "d": 7.24,
+  "p": 0.06,
+  "h": "9dc44cfe",
+  "t": "Only a mirage doesn't invent. It borrows. It's showing us something real.",
+  "dir": "[quietly, realizing] Only a mirage doesn't invent. It borrows. [pause] It's showing us something real."
+ },
+ "c2_04b-0": {
+  "d": 6.03,
+  "p": 0.06,
+  "h": "ba83edf5",
+  "t": "Towers. Cones and terraces. Walls without windows.",
+  "dir": "[hushed, awed] Towers. Cones and terraces. Walls without windows."
+ },
+ "c2_04b-1": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "0580fa45",
+  "t": "Bigger than anything in New York. Older than anything anywhere.",
+  "dir": "[overwhelmed] Bigger than anything in New York. Older than anything anywhere."
+ },
+ "c2_04b-2": {
+  "d": 5.15,
+  "p": 0.06,
+  "h": "bd975336",
+  "t": "Lake's specimens could have built a city like that. That's a mad thing to say.",
+  "dir": "[troubled, then a nervous laugh] Lake's specimens could have built a city like that. That's a mad thing to say."
+ },
+ "c2_05-0": {
+  "d": 1.72,
+  "p": 0.06,
+  "h": "eb23e34e",
+  "t": "We're through the pass.",
+  "dir": "[relieved exhale] We're through the pass."
+ },
+ "c2_05-1": {
+  "d": 5.41,
+  "p": 0.06,
+  "h": "359959ca",
+  "t": "Base. There is a city down there. Real stone. Miles of it, half under the ice.",
+  "dir": "[stunned, urgent] Base. There is a city down there. Real stone. Miles of it, half under the ice."
+ },
+ "c2_06a-0": {
+  "d": 2.27,
+  "p": 0.06,
+  "h": "7e4e8ef5",
+  "t": "Danforth's on the camera. Twelve plates.",
+  "dir": "[focused] Danforth's on the camera. Twelve plates."
+ },
+ "c2_06a-1": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "27d4e810",
+  "t": "He's shaking so much I'm not sure they'll come out.",
+  "dir": "[worried] He's shaking so much I'm not sure they'll come out."
+ },
+ "c2_06b-0": {
+  "d": 2.51,
+  "p": 0.06,
+  "h": "1b51b78f",
+  "t": "I'd like to. Danforth won't hear of it.",
+  "dir": "[frustrated, torn] I'd like to. Danforth won't hear of it."
+ },
+ "c2_06b-1": {
+  "d": 3.24,
+  "p": 0.06,
+  "h": "cc3514a2",
+  "t": "He says we've come too far to fly home and wonder.",
+  "dir": "[resigned] He says we've come too far to fly home and wonder."
+ },
+ "c2_07-0": {
+  "d": 1.15,
+  "p": 0.06,
+  "h": "d4edc737",
+  "t": "Wait.",
+  "dir": "[sharp, alarmed] Wait."
+ },
+ "c2_07-1": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "01eadb6f",
+  "t": "Downdraught. We're dropping. Hard.",
+  "dir": "[panicked, urgent] Downdraught. We're dropping. Hard."
+ },
+ "c2_07-2": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "2a696ac2",
+  "t": "I'll have to put it down on the plateau. Hold on.",
+  "dir": "[shouting over the wind, strained] I'll have to put it down on the plateau. Hold on."
+ },
+ "c2_08-1": {
+  "d": 3.55,
+  "p": 0.06,
+  "h": "6d25a3d6",
+  "t": "We're down.",
+  "dir": "[dazed, breathing hard] We're down."
+ },
+ "c2_08-2": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "3dfe1a24",
+  "t": "Danforth is hurt. His arm, I think. He's conscious.",
+  "dir": "[shaken, worried] Danforth is hurt. His arm, I think. He's conscious."
+ },
+ "c2_08-3": {
+  "d": 5.8,
+  "p": 0.06,
+  "h": "c7914161",
+  "t": "The plane is on its side. The stove survived. The radio too, obviously.",
+  "dir": "[shaky, a weak attempt at humour] The plane is on its side. The stove survived. The radio too, obviously."
+ },
+ "c2_09a-0": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "918563af",
+  "t": "Barely. He's grey. He keeps saying he's fine.",
+  "dir": "[worried, quietly] Barely. He's grey. He keeps saying he's fine."
+ },
+ "c2_09b-0": {
+  "d": 5.49,
+  "p": 0.06,
+  "h": "c0c3e401",
+  "t": "Not as it lies. The undercarriage is bent, and something is wrong in the fuel line.",
+  "dir": "[grim, assessing] Not as it lies. The undercarriage is bent, and something is wrong in the fuel line."
+ },
+ "c2_09b-1": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "6510033b",
+  "t": "That's tomorrow's problem.",
+  "dir": "[tired, wry] That's tomorrow's problem."
+ },
+ "c2_09x-0": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "79675613",
+  "t": "The medical kit survived. One ampoule of morphine.",
+  "dir": "[serious] The medical kit survived. One ampoule of morphine."
+ },
+ "c2_09x-1": {
+  "d": 4.91,
+  "p": 0.06,
+  "h": "67874077",
+  "t": "Danforth is asking for it. He's trying very hard not to.",
+  "dir": "[pained, gently] Danforth is asking for it. He's trying very hard not to."
+ },
+ "c2_09g-0": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "bd80556c",
+  "t": "Given. He's calmer. There's colour coming back to his face.",
+  "dir": "[relieved, softer] Given. He's calmer. There's colour coming back to his face."
+ },
+ "c2_10-0": {
+  "d": 5.12,
+  "p": 0.06,
+  "h": "dca079cf",
+  "t": "The wind's coming up off the plateau. Night in three hours.",
+  "dir": "[urgent, wind rising] The wind's coming up off the plateau. Night in three hours."
+ },
+ "c2_10-1": {
+  "d": 4.36,
+  "p": 0.06,
+  "h": "254b66cb",
+  "t": "There are ruins on the ridge above us. Or there's the fuselage.",
+  "dir": "[weighing it, tense] There are ruins on the ridge above us. Or there's the fuselage."
+ },
+ "c2_10-2": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "dc7b2c59",
+  "t": "Fuselage or the ruins? Tell me fast.",
+  "dir": "[urgent, pressing] Fuselage or the ruins? Tell me fast."
+ },
+ "c3_p1-0": {
+  "d": 4.02,
+  "p": 0.06,
+  "h": "bb8fb730",
+  "t": "Fuselage. I've wedged the door with a ration box.",
+  "dir": "[practical, cold] Fuselage. I've wedged the door with a ration box."
+ },
+ "c3_p1-1": {
+  "d": 3,
+  "p": 0.06,
+  "h": "4bbad299",
+  "t": "Danforth's arm is splinted with a map board.",
+  "dir": "[tired] Danforth's arm is splinted with a map board."
+ },
+ "c3_p1-2": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "ff291331",
+  "t": "Enough paraffin for the whole night, thanks to you.",
+  "dir": "[grateful, warmly] Enough paraffin for the whole night, thanks to you."
+ },
+ "c3_p1-3": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "451c916b",
+  "t": "Enough paraffin for half the night. Or all of it, if I ration.",
+  "dir": "[worried, calculating] Enough paraffin for half the night. Or all of it, if I ration."
+ },
+ "c3_p2-0": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "33be9b39",
+  "t": "Burn it now and keep him warm? Or ration it?",
+  "dir": "[torn, uncertain] Burn it now and keep him warm? Or ration it?"
+ },
+ "c3_p3a-0": {
+  "d": 5.3,
+  "p": 0.06,
+  "h": "1a835971",
+  "t": "Stove lit. The first warm air in two days.",
+  "dir": "[relieved, sighs] Stove lit. The first warm air in two days."
+ },
+ "c3_p3a-1": {
+  "d": 4.02,
+  "p": 0.06,
+  "h": "2492e0bc",
+  "t": "We'll be cold before dawn. But not yet.",
+  "dir": "[quietly, resigned] We'll be cold before dawn. But not yet."
+ },
+ "c3_p3b-0": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "7d955a24",
+  "t": "Rationed. Two hours on, two off.",
+  "dir": "[shivering, disciplined] Rationed. Two hours on, two off."
+ },
+ "c3_p3b-1": {
+  "d": 4.83,
+  "p": 0.06,
+  "h": "26ae6719",
+  "t": "It's very cold, Base. Colder than I'd like for his arm.",
+  "dir": "[shivering, worried] It's very cold, Base. Colder than I'd like for his arm."
+ },
+ "c3_p4-0": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "edbb5f25",
+  "t": "Danforth's asleep. I'll take the first watch.",
+  "dir": "[softly, so as not to wake him] Danforth's asleep. I'll take the first watch."
+ },
+ "c3_p4-1": {
+  "d": 4.02,
+  "p": 0.06,
+  "h": "4b5538e3",
+  "t": "Talk to me for a while, if you would. It helps.",
+  "dir": "[lonely, gently] Talk to me for a while, if you would. It helps."
+ },
+ "c3_p5a-0": {
+  "d": 4.83,
+  "p": 0.06,
+  "h": "bf3c90d4",
+  "t": "Lake was the best of us. Biologist. Impatient. Brilliant.",
+  "dir": "[fond, remembering] Lake was the best of us. Biologist. Impatient. Brilliant."
+ },
+ "c3_p5a-1": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "e01460cc",
+  "t": "He wanted to know what those things were more than he wanted to live.",
+  "dir": "[wistful] He wanted to know what those things were more than he wanted to live."
+ },
+ "c3_p5a-2": {
+  "d": 2.27,
+  "p": 0.06,
+  "h": "0b60da38",
+  "t": "I think that is what killed him.",
+  "dir": "[sad, quietly] I think that is what killed him."
+ },
+ "c3_p5b-0": {
+  "d": 5.64,
+  "p": 0.06,
+  "h": "629b4168",
+  "t": "Elms. The river. The university library, with its locked rooms.",
+  "dir": "[nostalgic, softly] Elms. The river. The university library, with its locked rooms."
+ },
+ "c3_p5b-1": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "268ff265",
+  "t": "Danforth reads in those rooms. Books he shouldn't.",
+  "dir": "[uneasy] Danforth reads in those rooms. Books he shouldn't."
+ },
+ "c3_p5b-2": {
+  "d": 3.79,
+  "p": 0.06,
+  "h": "721d52e4",
+  "t": "He quotes them when he's frightened. He's been quoting them all day.",
+  "dir": "[troubled, quietly] He quotes them when he's frightened. He's been quoting them all day."
+ },
+ "c3_p6-0": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "6c825f8f",
+  "t": "I'll try to rest. Stay close to the set.",
+  "dir": "[exhausted, softly] I'll try to rest. Stay close to the set."
+ },
+ "c3_fever-1": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "310252d9",
+  "t": "Base. The stove's out. I let it go too low.",
+  "dir": "[waking, alarmed, shivering] Base. The stove's out. I let it go too low."
+ },
+ "c3_fever-2": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "f5796fd3",
+  "t": "Danforth is shaking badly. Fever.",
+  "dir": "[frightened] Danforth is shaking badly. Fever."
+ },
+ "c3_fever-3": {
+  "d": 6.69,
+  "p": 0.06,
+  "h": "5e5fb3ea",
+  "t": "The ruins might hold heat better than this tin can. Or we wait for dawn. Three hours.",
+  "dir": "[desperate, thinking aloud] The ruins might hold heat better than this tin can. Or we wait for dawn. Three hours."
+ },
+ "c3_stay-0": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "99e64922",
+  "t": "Very well. Three hours.",
+  "dir": "[resigned, shivering] Very well. Three hours."
+ },
+ "c3_stay-1": {
+  "d": 3.97,
+  "p": 0.06,
+  "h": "c0a8ce37",
+  "t": "Four matches left. Three, now.",
+  "dir": "[teeth chattering, grim] Four matches left. [pause] Three, now."
+ },
+ "c3_cold-1": {
+  "d": 3.32,
+  "p": 0.06,
+  "h": "5868d066",
+  "t": "base. can't feel my hands.",
+  "dir": "[faint, slurred, freezing] base. can't feel my hands."
+ },
+ "c3_cold-2": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "fca23fae",
+  "t": "danforth stopped shaking an hour ago.",
+  "dir": "[slow, numb] danforth stopped shaking an hour ago."
+ },
+ "c3_cold-3": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "fa9189fc",
+  "t": "that's good, isn't it. that he stopped.",
+  "dir": "[confused, drifting] that's good, isn't it. that he stopped."
+ },
+ "c3_cold-4": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "c521aef9",
+  "t": "i'll rest my eyes until the sun...",
+  "dir": "[fading, barely a whisper] i'll rest my eyes until the sun..."
+ },
+ "c3_carry-0": {
+  "d": 2.04,
+  "p": 0.06,
+  "h": "1a98f5ac",
+  "t": "Right. Into the dark, then.",
+  "dir": "[grim resolve] Right. Into the dark, then."
+ },
+ "c3_r1-0": {
+  "d": 1.88,
+  "p": 0.06,
+  "h": "c5c3c19b",
+  "t": "Into the ruins.",
+  "dir": "[determined, wind] Into the ruins."
+ },
+ "c3_r1-1": {
+  "d": 5.07,
+  "p": 0.06,
+  "h": "007a6ea4",
+  "t": "Wind's at our backs. Danforth is walking, just about.",
+  "dir": "[straining, breathing hard] Wind's at our backs. Danforth is walking, just about."
+ },
+ "c3_r2-1": {
+  "d": 5.15,
+  "p": 0.06,
+  "h": "fbf2334f",
+  "t": "We're inside. A chamber of black stone, out of the wind.",
+  "dir": "[relieved, catching his breath] We're inside. A chamber of black stone, out of the wind."
+ },
+ "c3_r2-2": {
+  "d": 5.72,
+  "p": 0.06,
+  "h": "94327293",
+  "t": "The walls are carved. Long bands of images, like a frieze.",
+  "dir": "[wonder, quietly] The walls are carved. Long bands of images, like a frieze."
+ },
+ "c3_r2-3": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "49464be4",
+  "t": "Barrel-shaped figures. Exactly like Lake's sketches.",
+  "dir": "[chilled, whispering] Barrel-shaped figures. Exactly like Lake's sketches."
+ },
+ "c3_r2-4": {
+  "d": 4.83,
+  "p": 0.06,
+  "h": "ee565951",
+  "t": "Barrel-shaped figures, ridged, with folded wings.",
+  "dir": "[uneasy, whispering] Barrel-shaped figures, ridged, with folded wings."
+ },
+ "c3_r2-5": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "2fad6016",
+  "t": "The stone is warmer than it has any right to be.",
+  "dir": "[unnerved] The stone is warmer than it has any right to be."
+ },
+ "c3_r3a-0": {
+  "d": 3.94,
+  "p": 0.06,
+  "h": "6b9a85c0",
+  "t": "Lit. Danforth is asleep already. Exhausted.",
+  "dir": "[softly, relieved] Lit. Danforth is asleep already. Exhausted."
+ },
+ "c3_r3a-1": {
+  "d": 1.8,
+  "p": 0.06,
+  "h": "6a025066",
+  "t": "I'll sit up a while.",
+  "dir": "[tired, quietly] I'll sit up a while."
+ },
+ "c3_r3b-0": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "dc702b65",
+  "t": "By lamplight, then. Only a minute.",
+  "dir": "[curious, hushed] By lamplight, then. Only a minute."
+ },
+ "c3_r3b-1": {
+  "d": 9.33,
+  "p": 0.06,
+  "h": "0180801d",
+  "t": "They run in rows, like pages. The figures build things. Fly. Swim.",
+  "dir": "[fascinated, slowly] They run in rows, like pages. The figures build things. Fly. Swim."
+ },
+ "c3_r3b-2": {
+  "d": 4.91,
+  "p": 0.06,
+  "h": "1cc19be7",
+  "t": "They are a history, Base. Someone wrote a history on these walls.",
+  "dir": "[awed, whispering] They are a history, Base. Someone wrote a history on these walls."
+ },
+ "c3_r4-0": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "535db491",
+  "t": "I'll try to sleep. Stay close to the set.",
+  "dir": "[exhausted, softly] I'll try to sleep. Stay close to the set."
+ },
+ "c3_sound-1": {
+  "d": 1.96,
+  "p": 0.06,
+  "h": "a9c89ef0",
+  "t": "Base. Are you there?",
+  "dir": "[whispering, urgent] Base. Are you there?"
+ },
+ "c3_sound-2": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "b8608638",
+  "t": "Something woke me. A sound outside.",
+  "dir": "[whispering, frightened] Something woke me. A sound outside."
+ },
+ "c3_sound-3": {
+  "d": 5.33,
+  "p": 0.06,
+  "h": "4a8a7334",
+  "t": "Piping. Musical. Very far off.",
+  "dir": "[terrified whisper] Piping. Musical. [pause] Very far off."
+ },
+ "c3_s1a-0": {
+  "d": 4.36,
+  "p": 0.06,
+  "h": "be493db7",
+  "t": "Yes. The wind in the stone. That must be it.",
+  "dir": "[wanting to believe, unsteady] Yes. The wind in the stone. That must be it."
+ },
+ "c3_s1a-1": {
+  "d": 2.74,
+  "p": 0.06,
+  "h": "464bd889",
+  "t": "I don't believe that, and neither do you.",
+  "dir": "[quietly, honest, afraid] I don't believe that, and neither do you."
+ },
+ "c3_s1b-0": {
+  "d": 4.44,
+  "p": 0.06,
+  "h": "7f4a8485",
+  "t": "I won't. I've put my hands over my ears like a child.",
+  "dir": "[trembling, ashamed] I won't. I've put my hands over my ears like a child."
+ },
+ "c3_s1b-1": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "3fd8c1ef",
+  "t": "It stopped. Ten minutes ago now.",
+  "dir": "[shaky relief, whispering] It stopped. Ten minutes ago now."
+ },
+ "c3_dawn-0": {
+  "d": 4.99,
+  "p": 0.06,
+  "h": "205b2409",
+  "t": "Morning. Or what passes for it. The sun never quite gets up, here.",
+  "dir": "[weary, bleak] Morning. Or what passes for it. The sun never quite gets up, here."
+ },
+ "c3_dawn-1": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "4dff13e4",
+  "t": "Base. There are tracks in the snow around us.",
+  "dir": "[alarmed, lowering his voice] Base. There are tracks in the snow around us."
+ },
+ "c3_dawn-2": {
+  "d": 10.68,
+  "p": 0.06,
+  "h": "3578a0d8",
+  "t": "Not ours. Not boots. Something dragged, in a wide loop. Then away, toward the city.",
+  "dir": "[disturbed, slowly] Not ours. Not boots. Something dragged, in a wide loop. Then away, toward the city."
+ },
+ "c3_d1a-0": {
+  "d": 4.28,
+  "p": 0.06,
+  "h": "f4615635",
+  "t": "They lead to the edge of the city and stop at a wall.",
+  "dir": "[tense, quietly] They lead to the edge of the city and stop at a wall."
+ },
+ "c3_d1a-1": {
+  "d": 6.84,
+  "p": 0.06,
+  "h": "3b1dd022",
+  "t": "No door. Just a wall. The snow is smooth right up to the stone.",
+  "dir": "[unnerved, slowly] No door. Just a wall. The snow is smooth right up to the stone."
+ },
+ "c3_d1b-0": {
+  "d": 2.74,
+  "p": 0.06,
+  "h": "0dae5555",
+  "t": "Agreed. I don't want to know.",
+  "dir": "[relieved, firm] Agreed. I don't want to know."
+ },
+ "c3_end-0": {
+  "d": 4.36,
+  "p": 0.06,
+  "h": "b99b685e",
+  "t": "I've looked at the plane. The fuel line is split and the tank weeps.",
+  "dir": "[practical, grim] I've looked at the plane. The fuel line is split and the tank weeps."
+ },
+ "c3_end-1": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "e79b6162",
+  "t": "I can patch the line. It will take the better part of an hour.",
+  "dir": "[focused] I can patch the line. It will take the better part of an hour."
+ },
+ "c3_end-2": {
+  "d": 3.55,
+  "p": 0.06,
+  "h": "d443b448",
+  "t": "Danforth wants to follow the sledge tracks into the city while I work.",
+  "dir": "[worried] Danforth wants to follow the sledge tracks into the city while I work."
+ },
+ "c3_end-3": {
+  "d": 2.04,
+  "p": 0.06,
+  "h": "1c3e9f29",
+  "t": "I'd rather we stayed together.",
+  "dir": "[uneasy, firm] I'd rather we stayed together."
+ },
+ "c3_fix-0": {
+  "d": 2.51,
+  "p": 0.06,
+  "h": "162692e5",
+  "t": "Right. Stand by. I need both hands.",
+  "dir": "[brisk] Right. Stand by. I need both hands."
+ },
+ "c3_gone-1": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "47fd250e",
+  "t": "Line is patched. Enough fuel to clear the range, perhaps.",
+  "dir": "[satisfied, tired] Line is patched. Enough fuel to clear the range, perhaps."
+ },
+ "c3_gone-2": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "a77184d1",
+  "t": "Base. Danforth isn't here.",
+  "dir": "[sudden alarm] Base. Danforth isn't here."
+ },
+ "c3_gone-3": {
+  "d": 4.6,
+  "p": 0.06,
+  "h": "a05d121a",
+  "t": "His tracks go into the city. He went after the sledge alone.",
+  "dir": "[panicked, breathing fast] His tracks go into the city. He went after the sledge alone."
+ },
+ "c3_gone-4": {
+  "d": 1.46,
+  "p": 0.06,
+  "h": "6977637a",
+  "t": "I'm going after him.",
+  "dir": "[frightened but resolute] I'm going after him."
+ },
+ "c3_together-0": {
+  "d": 5.49,
+  "p": 0.06,
+  "h": "3eda2263",
+  "t": "Together, then. The plane will keep. It'll lose a little fuel, and I'll have to accept that.",
+  "dir": "[resigned, practical] Together, then. The plane will keep. It'll lose a little fuel, and I'll have to accept that."
+ },
+ "c3_together-1": {
+  "d": 3.94,
+  "p": 0.06,
+  "h": "7703e50b",
+  "t": "The tracks lead between two towers, toward the centre.",
+  "dir": "[tense, hushed] The tracks lead between two towers, toward the centre."
  }
 }
