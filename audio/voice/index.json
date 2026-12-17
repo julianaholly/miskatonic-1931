@@ -1097,5 +1097,1454 @@
   "h": "7703e50b",
   "t": "The tracks lead between two towers, toward the centre.",
   "dir": "[tense, hushed] The tracks lead between two towers, toward the centre."
+ },
+ "c4_start-1": {
+  "d": 7.24,
+  "p": 0.06,
+  "h": "5352a44e",
+  "t": "Found Danforth. He was standing in front of a wall, not moving. He's all right.",
+  "dir": "[out of breath, relieved] Found Danforth. [uneasy] He was standing in front of a wall, not moving. [reassuring] He's all right."
+ },
+ "c4_start-2": {
+  "d": 5.15,
+  "p": 0.06,
+  "h": "05c2612d",
+  "t": "The city goes on for miles. Every surface is carved.",
+  "dir": "[awed, hushed] The city goes on for miles. Every surface is carved."
+ },
+ "c4_start-3": {
+  "d": 5.88,
+  "p": 0.06,
+  "h": "d99bfdd9",
+  "t": "The streets are not streets. They are ramps. Nothing here was built for feet.",
+  "dir": "[unsettled, slowly] The streets are not streets. They are ramps. [quietly] Nothing here was built for feet."
+ },
+ "c4_02a-0": {
+  "d": 4.68,
+  "p": 0.06,
+  "h": "956a3598",
+  "t": "Whatever the specimens were. Things that glided, or slid.",
+  "dir": "[uneasy] Whatever the specimens were. Things that glided, or slid."
+ },
+ "c4_02a-1": {
+  "d": 3.87,
+  "p": 0.06,
+  "h": "2e4a3099",
+  "t": "There are no stairs anywhere. Not one.",
+  "dir": "[disquieted] There are no stairs anywhere. Not one."
+ },
+ "c4_02b-0": {
+  "d": 6.35,
+  "p": 0.06,
+  "h": "c407ddea",
+  "t": "We are. They lead toward the middle. Downhill. Always downhill.",
+  "dir": "[grim] We are. They lead toward the middle. Downhill. [ominous] Always downhill."
+ },
+ "c4_02x-0": {
+  "d": 6.35,
+  "p": 0.06,
+  "h": "0333b3a3",
+  "t": "Danforth keeps stopping. He's touching the carvings. Reading them with his fingertips.",
+  "dir": "[worried, low] Danforth keeps stopping. He's touching the carvings. Reading them with his fingertips."
+ },
+ "c4_02x-1": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "b28c6fcc",
+  "t": "He says he can almost hear them.",
+  "dir": "[uneasy whisper] He says he can almost hear them."
+ },
+ "c4_02y-0": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "0306f870",
+  "t": "He's smiling. I wish he wouldn't.",
+  "dir": "[troubled] He's smiling. [quietly] I wish he wouldn't."
+ },
+ "c4_02y-1": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "bcfbf026",
+  "t": "He says they were lonely, at the end.",
+  "dir": "[sad, eerie] He says they were lonely, at the end."
+ },
+ "c4_03-0": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "bf2763fc",
+  "t": "We're in a great hall. Five-sided, like everything here.",
+  "dir": "[echoing awe] We're in a great hall. Five-sided, like everything here."
+ },
+ "c4_03-1": {
+  "d": 6.03,
+  "p": 0.06,
+  "h": "54561a95",
+  "t": "The carvings tell a story, Base. A history. I think I could read it, given time.",
+  "dir": "[fascinated, the scientist in him] The carvings tell a story, Base. A history. I think I could read it, given time."
+ },
+ "c4_04a-0": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "dd4484d1",
+  "t": "Very well. I'll copy what I can by lamplight.",
+  "dir": "[eager, focused] Very well. I'll copy what I can by lamplight."
+ },
+ "c4_05-1": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "61e392cd",
+  "t": "They came from the stars, Base. The barrel-things.",
+  "dir": "[stunned, hushed] They came from the stars, Base. The barrel-things."
+ },
+ "c4_05-2": {
+  "d": 3,
+  "p": 0.06,
+  "h": "ca14fdb9",
+  "t": "They built this city before there was life on land.",
+  "dir": "[wondering] They built this city before there was life on land."
+ },
+ "c4_05-3": {
+  "d": 6.43,
+  "p": 0.06,
+  "h": "887a03f6",
+  "t": "They made servants. Great shapeless things that took any form they were told to.",
+  "dir": "[darkening] They made servants. Great shapeless things that took any form they were told to."
+ },
+ "c4_05-4": {
+  "d": 2.12,
+  "p": 0.06,
+  "h": "dd1d283a",
+  "t": "And the servants learned.",
+  "dir": "[ominous, quiet] And the servants learned."
+ },
+ "c4_04b-0": {
+  "d": 3,
+  "p": 0.06,
+  "h": "d20d0f77",
+  "t": "Agreed. The carvings will outlast us.",
+  "dir": "[resigned] Agreed. The carvings will outlast us."
+ },
+ "c4_06-0": {
+  "d": 3.32,
+  "p": 0.06,
+  "h": "77d0adb4",
+  "t": "Base. We've found the sledge.",
+  "dir": "[shaken, low] Base. We've found the sledge."
+ },
+ "c4_06-1": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "e8a0b6ff",
+  "t": "Gedney is on it. Wrapped in canvas, with the missing dog.",
+  "dir": "[grief, struggling] Gedney is on it. Wrapped in canvas, with the missing dog."
+ },
+ "c4_06-2": {
+  "d": 6.19,
+  "p": 0.06,
+  "h": "b4a0276b",
+  "t": "Packed. Labelled, almost. As if someone meant to study them later.",
+  "dir": "[horrified, slowly] Packed. Labelled, almost. As if someone meant to study them later."
+ },
+ "c4_07a-0": {
+  "d": 2.27,
+  "p": 0.06,
+  "h": "fd641a28",
+  "t": "Yes. You're right.",
+  "dir": "[quietly, conceding] Yes. You're right."
+ },
+ "c4_07b-0": {
+  "d": 6.45,
+  "p": 0.06,
+  "h": "7362d773",
+  "t": "Lake's instruments. A tent pole. Matches. A few books.",
+  "dir": "[listing, numb] Lake's instruments. A tent pole. Matches. A few books."
+ },
+ "c4_07b-1": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "0f1d8a6b",
+  "t": "Things that interested someone. Someone who had never seen them before.",
+  "dir": "[chilled realization] Things that interested someone. Someone who had never seen them before."
+ },
+ "c4_08-0": {
+  "d": 5.15,
+  "p": 0.06,
+  "h": "f6e706e2",
+  "t": "Danforth wants to bury Gedney. Here, under the stones.",
+  "dir": "[gently] Danforth wants to bury Gedney. Here, under the stones."
+ },
+ "c4_08-1": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "3e6c8966",
+  "t": "It would take time we may not have.",
+  "dir": "[torn] It would take time we may not have."
+ },
+ "c4_09a-0": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "e21ee100",
+  "t": "Thank you. It matters to Danforth. It matters to me.",
+  "dir": "[moved, softly] Thank you. It matters to Danforth. It matters to me."
+ },
+ "c4_09a-1": {
+  "d": 3.47,
+  "p": 0.06,
+  "h": "9274a2b7",
+  "t": "We've no shovel. We'll cover him with what we can.",
+  "dir": "[sombre] We've no shovel. We'll cover him with what we can."
+ },
+ "c4_09b-0": {
+  "d": 2.74,
+  "p": 0.06,
+  "h": "2e8e7f59",
+  "t": "Yes. The living first.",
+  "dir": "[heavy, resigned] Yes. The living first."
+ },
+ "c4_09b-1": {
+  "d": 1.96,
+  "p": 0.06,
+  "h": "271f36ee",
+  "t": "Danforth won't look at me.",
+  "dir": "[hurt, quietly] Danforth won't look at me."
+ },
+ "c4_10-0": {
+  "d": 5.3,
+  "p": 0.06,
+  "h": "5ecb3884",
+  "t": "There is a ramp at the far end of the hall, going down.",
+  "dir": "[tense] There is a ramp at the far end of the hall, going down."
+ },
+ "c4_10-1": {
+  "d": 7.47,
+  "p": 0.06,
+  "h": "a2a5fab3",
+  "t": "Cold air comes up it. And something else. A smell, like petrol.",
+  "dir": "[uneasy] Cold air comes up it. [sniffs] And something else. A smell, like petrol."
+ },
+ "c4_11-0": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "7846f17c",
+  "t": "I tried, Base. He won't.",
+  "dir": "[frustrated, tired] I tried, Base. He won't."
+ },
+ "c4_11-1": {
+  "d": 4.44,
+  "p": 0.06,
+  "h": "6f197b5b",
+  "t": "He says if we don't see it, we'll spend our lives imagining it.",
+  "dir": "[quietly, almost agreeing] He says if we don't see it, we'll spend our lives imagining it."
+ },
+ "c4_11-2": {
+  "d": 1.65,
+  "p": 0.06,
+  "h": "81d00261",
+  "t": "We're going down.",
+  "dir": "[resolved, grim] We're going down."
+ },
+ "c5_start-1": {
+  "d": 5.56,
+  "p": 0.06,
+  "h": "067ad149",
+  "t": "We've gone deeper. The halls here are lower, and older.",
+  "dir": "[hushed, tense] We've gone deeper. The halls here are lower, and older."
+ },
+ "c5_start-2": {
+  "d": 4.83,
+  "p": 0.06,
+  "h": "275a1dac",
+  "t": "Base, the carvings change as we go down. They get later. Cruder.",
+  "dir": "[troubled] Base, the carvings change as we go down. They get later. Cruder."
+ },
+ "c5_start-3": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "db194ec5",
+  "t": "As if the artists had forgotten how.",
+  "dir": "[melancholy] As if the artists had forgotten how."
+ },
+ "c5_02a-0": {
+  "d": 5.8,
+  "p": 0.06,
+  "h": "f28927ae",
+  "t": "The servants. Rising up. Pouring over the builders like a tide.",
+  "dir": "[horrified, low] The servants. Rising up. Pouring over the builders like a tide."
+ },
+ "c5_02a-1": {
+  "d": 5.15,
+  "p": 0.06,
+  "h": "e74696f8",
+  "t": "Then the builders, fewer and fewer, retreating underground. To a sea.",
+  "dir": "[sombre] Then the builders, fewer and fewer, retreating underground. To a sea."
+ },
+ "c5_02b-0": {
+  "d": 3.47,
+  "p": 0.06,
+  "h": "fcef1e88",
+  "t": "Strong enough. For now.",
+  "dir": "[uncertain] Strong enough. For now."
+ },
+ "c5_02b-1": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "305a1349",
+  "t": "Dimming. I'm walking by touch where I can.",
+  "dir": "[worried, careful] Dimming. I'm walking by touch where I can."
+ },
+ "c5_03-0": {
+  "d": 5.64,
+  "p": 0.06,
+  "h": "10436f4a",
+  "t": "There is a crack across the floor ahead. As wide as a man is tall.",
+  "dir": "[tense] There is a crack across the floor ahead. As wide as a man is tall."
+ },
+ "c5_03-1": {
+  "d": 5.96,
+  "p": 0.06,
+  "h": "d741dbdf",
+  "t": "We can jump it. Or there's a gallery round the side. Longer. Darker.",
+  "dir": "[weighing it] We can jump it. Or there's a gallery round the side. [uneasy] Longer. Darker."
+ },
+ "c5_jump-0": {
+  "d": 2.56,
+  "p": 0.06,
+  "h": "92b71e42",
+  "t": "Danforth first. Good.",
+  "dir": "[tense, encouraging] Danforth first. [relieved] Good."
+ },
+ "c5_jump-1": {
+  "d": 0.84,
+  "p": 0.06,
+  "h": "3df589e6",
+  "t": "Now me.",
+  "dir": "[bracing himself] Now me."
+ },
+ "c5_jump-2": {
+  "d": 7.55,
+  "p": 0.06,
+  "h": "c54270ba",
+  "t": "Made it. The floor groaned under us. I don't want to do that again.",
+  "dir": "[panting, relieved] Made it. [shaky laugh] The floor groaned under us. I don't want to do that again."
+ },
+ "c5_fall-0": {
+  "d": 3.94,
+  "p": 0.06,
+  "h": "70d0c73e",
+  "t": "Danforth can't jump. Not with the arm. Not with the fever.",
+  "dir": "[anxious] Danforth can't jump. Not with the arm. Not with the fever."
+ },
+ "c5_fall-1": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "e331931a",
+  "t": "I'll go first and catch him. I'll—",
+  "dir": "[determined, straining] I'll go first and catch him. [alarmed] I'll—"
+ },
+ "c5_fall-2": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "bf210a37",
+  "t": "The edge is going. Base, the edge is...",
+  "dir": "[panicked] The edge is going. [terrified] Base, the edge is..."
+ },
+ "c5_gal-0": {
+  "d": 4.44,
+  "p": 0.06,
+  "h": "4789c402",
+  "t": "The gallery runs along the edge of the crack. Slow going.",
+  "dir": "[careful, focused] The gallery runs along the edge of the crack. Slow going."
+ },
+ "c5_gal-1": {
+  "d": 5.49,
+  "p": 0.06,
+  "h": "a2e7a6ea",
+  "t": "Base, some of the carvings here are fresh. The chisel marks are clean.",
+  "dir": "[alarmed whisper] Base, some of the carvings here are fresh. The chisel marks are clean."
+ },
+ "c5_gdark-0": {
+  "d": 3.87,
+  "p": 0.06,
+  "h": "e5ccb4b8",
+  "t": "No light at all. I'm feeling along the wall.",
+  "dir": "[frightened, breathing hard] No light at all. I'm feeling along the wall."
+ },
+ "c5_gdark-1": {
+  "d": 1.65,
+  "p": 0.06,
+  "h": "5fb7b2c1",
+  "t": "The wall ends.",
+  "dir": "[startled] The wall ends."
+ },
+ "c5_gdark-2": {
+  "d": 2.04,
+  "p": 0.06,
+  "h": "f76e4836",
+  "t": "The floor—",
+  "dir": "[panicked gasp] The floor—"
+ },
+ "c5_05-1": {
+  "d": 4.13,
+  "p": 0.06,
+  "h": "02d2cc80",
+  "t": "There's a map here, Base. Carved into the floor.",
+  "dir": "[excited, hushed] There's a map here, Base. Carved into the floor."
+ },
+ "c5_05-2": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "021fe1cd",
+  "t": "The whole city. And tunnels, running down to the buried sea.",
+  "dir": "[awed] The whole city. And tunnels, running down to the buried sea."
+ },
+ "c5_05-3": {
+  "d": 3.24,
+  "p": 0.06,
+  "h": "eda6607e",
+  "t": "I could copy it. Twenty minutes, by lamplight.",
+  "dir": "[eager] I could copy it. Twenty minutes, by lamplight."
+ },
+ "c5_06a-0": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "21c22679",
+  "t": "Copying. Talk to me if you hear me stop.",
+  "dir": "[concentrating, quietly] Copying. Talk to me if you hear me stop."
+ },
+ "c5_07-1": {
+  "d": 4.52,
+  "p": 0.06,
+  "h": "c673241d",
+  "t": "Copied. Every tunnel. I've marked a way out that doesn't use the main ramp.",
+  "dir": "[satisfied, relieved] Copied. Every tunnel. I've marked a way out that doesn't use the main ramp."
+ },
+ "c5_06b-0": {
+  "d": 0.91,
+  "p": 0.06,
+  "h": "b4776f61",
+  "t": "Moving.",
+  "dir": "[brisk] Moving."
+ },
+ "c5_07x-0": {
+  "d": 3.47,
+  "p": 0.06,
+  "h": "62ef0f83",
+  "t": "There's a doorway here, sealed with a slab.",
+  "dir": "[cautious] There's a doorway here, sealed with a slab."
+ },
+ "c5_07x-1": {
+  "d": 3.27,
+  "p": 0.06,
+  "h": "78133f29",
+  "t": "Something has scratched at it. From the other side.",
+  "dir": "[frightened whisper] Something has scratched at it. From the other side."
+ },
+ "c5_07y-0": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "cf0dea16",
+  "t": "Nothing. Dark.",
+  "dir": "[whispering] Nothing. Dark."
+ },
+ "c5_07y-1": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "c92823bb",
+  "t": "Then the dark moved back from the crack.",
+  "dir": "[terrified, slow] Then the dark moved back from the crack."
+ },
+ "c5_07y-2": {
+  "d": 2.27,
+  "p": 0.06,
+  "h": "d3fb321b",
+  "t": "As if it had been looking out.",
+  "dir": "[horrified whisper] As if it had been looking out."
+ },
+ "c5_08-0": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "fcc31a54",
+  "t": "Base. Penguins.",
+  "dir": "[astonished] Base. Penguins."
+ },
+ "c5_08-1": {
+  "d": 5.8,
+  "p": 0.06,
+  "h": "40d506c7",
+  "t": "Huge. Albino. Taller than any king penguin I've ever seen.",
+  "dir": "[amazed] Huge. Albino. Taller than any king penguin I've ever seen."
+ },
+ "c5_08-2": {
+  "d": 6.77,
+  "p": 0.06,
+  "h": "98b4729f",
+  "t": "No eyes. Not blind. Eyeless. Generations down here in the dark.",
+  "dir": "[unsettled wonder] No eyes. Not blind. Eyeless. Generations down here in the dark."
+ },
+ "c5_08-3": {
+  "d": 5.07,
+  "p": 0.06,
+  "h": "ee822299",
+  "t": "They waddle right past us. No fear of us at all. They're fleeing something else.",
+  "dir": "[growing dread] They waddle right past us. No fear of us at all. They're fleeing something else."
+ },
+ "c5_09a-0": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "421a4003",
+  "t": "I said so. Danforth laughed. Not his laugh.",
+  "dir": "[disturbed] I said so. Danforth laughed. [quietly] Not his laugh."
+ },
+ "c5_09a-1": {
+  "d": 3.79,
+  "p": 0.06,
+  "h": "2fde1a48",
+  "t": "He's already walking into the tunnel. I can't leave him.",
+  "dir": "[desperate] He's already walking into the tunnel. I can't leave him."
+ },
+ "c5_09b-0": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "85209276",
+  "t": "Danforth was already walking.",
+  "dir": "[weary] Danforth was already walking."
+ },
+ "c5_09b-1": {
+  "d": 1.88,
+  "p": 0.06,
+  "h": "7e33ef09",
+  "t": "We're going down.",
+  "dir": "[grim, quiet] We're going down."
+ },
+ "c6_start-1": {
+  "d": 6.03,
+  "p": 0.06,
+  "h": "d7eefd4c",
+  "t": "We're in a tunnel, sloping down. Warmer here. Much warmer.",
+  "dir": "[uneasy] We're in a tunnel, sloping down. Warmer here. Much warmer."
+ },
+ "c6_start-2": {
+  "d": 1.88,
+  "p": 0.06,
+  "h": "746b4f44",
+  "t": "The petrol smell is stronger.",
+  "dir": "[disgusted] The petrol smell is stronger."
+ },
+ "c6_start-3": {
+  "d": 6.27,
+  "p": 0.06,
+  "h": "8c2307bc",
+  "t": "And there are marks on the floor. Drag marks, as wide as a cart.",
+  "dir": "[alarmed, low] And there are marks on the floor. Drag marks, as wide as a cart."
+ },
+ "c6_02a-0": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "a4212177",
+  "t": "Lamp off.",
+  "dir": "[whispering] Lamp off."
+ },
+ "c6_03-1": {
+  "d": 2.59,
+  "p": 0.06,
+  "h": "4350e29f",
+  "t": "There's a sound. Very far down.",
+  "dir": "[whispering, tense] There's a sound. Very far down."
+ },
+ "c6_03-2": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "f8347d1f",
+  "t": "Piping. Like a flute played under water.",
+  "dir": "[whispering, eerie] Piping. Like a flute played under water."
+ },
+ "c6_03-3": {
+  "d": 3.87,
+  "p": 0.06,
+  "h": "ab5e1f88",
+  "t": "Tekeli-li. That's what it says. Tekeli-li.",
+  "dir": "[terrified whisper] Tekeli-li. That's what it says. Tekeli-li."
+ },
+ "c6_02b-0": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "89fbee2a",
+  "t": "Moving. The lamp's beginning to dim.",
+  "dir": "[worried] Moving. The lamp's beginning to dim."
+ },
+ "c6_03x-0": {
+  "d": 4.6,
+  "p": 0.06,
+  "h": "c88d382d",
+  "t": "One of the penguins is following us. Bumping at Danforth's legs.",
+  "dir": "[surprised, softening] One of the penguins is following us. Bumping at Danforth's legs."
+ },
+ "c6_03x-1": {
+  "d": 6.03,
+  "p": 0.06,
+  "h": "011e0cc3",
+  "t": "Eyeless. White as paper. It makes a muffled piping and wants the warmth of us.",
+  "dir": "[pitying] Eyeless. White as paper. It makes a muffled piping and wants the warmth of us."
+ },
+ "c6_03y-0": {
+  "d": 3.94,
+  "p": 0.06,
+  "h": "b4de8fca",
+  "t": "Gone. Squawking back down the tunnel.",
+  "dir": "[tense] Gone. Squawking back down the tunnel."
+ },
+ "c6_03y-1": {
+  "d": 3.19,
+  "p": 0.06,
+  "h": "850a82d0",
+  "t": "Something down there answered it. Not a bird.",
+  "dir": "[frightened whisper] Something down there answered it. Not a bird."
+ },
+ "c6_04-0": {
+  "d": 4.91,
+  "p": 0.06,
+  "h": "477a54ac",
+  "t": "We've found the barrel-things. The ones from Lake's cave.",
+  "dir": "[shocked] We've found the barrel-things. The ones from Lake's cave."
+ },
+ "c6_04-1": {
+  "d": 4.13,
+  "p": 0.06,
+  "h": "35acc2bd",
+  "t": "Four of them. Their heads are gone. Not cut. Pulled.",
+  "dir": "[horrified] Four of them. Their heads are gone. Not cut. [disgusted] Pulled."
+ },
+ "c6_04-2": {
+  "d": 6.92,
+  "p": 0.06,
+  "h": "a82a2d9b",
+  "t": "And there is slime on everything. Black. Glistening. There are bubbles in it.",
+  "dir": "[revolted, low] And there is slime on everything. Black. Glistening. There are bubbles in it."
+ },
+ "c6_05-0": {
+  "d": 1.88,
+  "p": 0.06,
+  "h": "c5752f2b",
+  "t": "It's moving, Base.",
+  "dir": "[terrified whisper] It's moving, Base."
+ },
+ "c6_05-1": {
+  "d": 8.52,
+  "p": 0.06,
+  "h": "f7d77d82",
+  "t": "The bubbles open and close. Very slowly, it slides back down the tunnel. Toward the dark.",
+  "dir": "[transfixed, slowly] The bubbles open and close. Very slowly, it slides back down the tunnel. Toward the dark."
+ },
+ "c6_05-2": {
+  "d": 2.53,
+  "p": 0.06,
+  "h": "b1ec56e4",
+  "t": "As if it's going home.",
+  "dir": "[eerie, quiet] As if it's going home."
+ },
+ "c6_06a-0": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "c263f8c9",
+  "t": "In a specimen tin. Lake's tin.",
+  "dir": "[nervous] In a specimen tin. Lake's tin."
+ },
+ "c6_06a-1": {
+  "d": 2.12,
+  "p": 0.06,
+  "h": "54967b6e",
+  "t": "It's warm through the metal.",
+  "dir": "[uneasy, quiet] It's warm through the metal."
+ },
+ "c7_start-1": {
+  "d": 4.02,
+  "p": 0.06,
+  "h": "62b718f5",
+  "t": "We're moving. I can still hear it. It's closer.",
+  "dir": "[out of breath, frightened] We're moving. I can still hear it. It's closer."
+ },
+ "c7_start-2": {
+  "d": 3.55,
+  "p": 0.06,
+  "h": "c4aab6d8",
+  "t": "Base. Something is coming up the tunnel.",
+  "dir": "[panicked whisper] Base. Something is coming up the tunnel."
+ },
+ "c7_dark-0": {
+  "d": 4.6,
+  "p": 0.06,
+  "h": "467a8df3",
+  "t": "The lamp's dead. I can't see my own hands.",
+  "dir": "[panicking, breathing fast] The lamp's dead. I can't see my own hands."
+ },
+ "c7_dark-1": {
+  "d": 4.36,
+  "p": 0.06,
+  "h": "214e1eab",
+  "t": "Only the green. Eyes opening in the dark, coming closer.",
+  "dir": "[terrified] Only the green. Eyes opening in the dark, coming closer."
+ },
+ "c7_dark-2": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "1e222005",
+  "t": "Danforth is pulling at my sleeve. The sound is everywhere.",
+  "dir": "[desperate] Danforth is pulling at my sleeve. The sound is everywhere."
+ },
+ "c7_dark-3": {
+  "d": 3.87,
+  "p": 0.06,
+  "h": "00671b29",
+  "t": "it is not the wind. it was never the wind.",
+  "dir": "[broken whisper] it is not the wind. it was never the wind."
+ },
+ "c7_dark-4": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "bed6b95a",
+  "t": "tekeli-li...",
+  "dir": "[faint, fading whisper] tekeli-li..."
+ },
+ "c7_02-0": {
+  "d": 4.6,
+  "p": 0.06,
+  "h": "5155649f",
+  "t": "It's bigger than a subway train. It fills the tunnel. Wall to wall.",
+  "dir": "[terrified, rushed] It's bigger than a subway train. It fills the tunnel. Wall to wall."
+ },
+ "c7_02-1": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "1ecd5075",
+  "t": "No shape. A mass of bubbles. Black. Heaving.",
+  "dir": "[horrified] No shape. A mass of bubbles. Black. Heaving."
+ },
+ "c7_02-2": {
+  "d": 5.36,
+  "p": 0.06,
+  "h": "b574c9bf",
+  "t": "It glows. Faintly. From inside itself.",
+  "dir": "[awed terror] It glows. Faintly. From inside itself."
+ },
+ "c7_02-3": {
+  "d": 6.84,
+  "p": 0.06,
+  "h": "9df27536",
+  "t": "Eyes. Hundreds of them. Forming and unforming all over the front of it. Green, like sores of light.",
+  "dir": "[horrified, voice shaking] Eyes. Hundreds of them. Forming and unforming all over the front of it. Green, like sores of light."
+ },
+ "c7_02-4": {
+  "d": 3.32,
+  "p": 0.06,
+  "h": "9d2732db",
+  "t": "It's going over the penguins. It doesn't even slow.",
+  "dir": "[panicked] It's going over the penguins. It doesn't even slow."
+ },
+ "c7_02-5": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "61132e25",
+  "t": "Tekeli-li! Tekeli-li!",
+  "dir": "[shouting, terrified] Tekeli-li! Tekeli-li!"
+ },
+ "c7_02-6": {
+  "d": 1.38,
+  "p": 0.06,
+  "h": "939116ba",
+  "t": "It's faster than us.",
+  "dir": "[running, desperate] It's faster than us."
+ },
+ "c7_slow-0": {
+  "d": 3.55,
+  "p": 0.06,
+  "h": "8db02c14",
+  "t": "The penguins are in the way. Dozens of them, frantic, piping.",
+  "dir": "[panicked, out of breath] The penguins are in the way. Dozens of them, frantic, piping."
+ },
+ "c7_slow-1": {
+  "d": 6.35,
+  "p": 0.06,
+  "h": "27e47601",
+  "t": "It's crushing them. Not slowing. The green eyes, all of them, on us.",
+  "dir": "[horrified] It's crushing them. Not slowing. [terrified] The green eyes, all of them, on us."
+ },
+ "c7_slow-2": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "11824257",
+  "t": "Tekeli-li! Tekeli-li!",
+  "dir": "[screaming] Tekeli-li! Tekeli-li!"
+ },
+ "c7_slow-3": {
+  "d": 2.01,
+  "p": 0.06,
+  "h": "d737d668",
+  "t": "it's so...",
+  "dir": "[faint, overwhelmed whisper] it's so..."
+ },
+ "c7_lost-0": {
+  "d": 5.09,
+  "p": 0.06,
+  "h": "7da6f2f3",
+  "t": "This passage forks. And forks again.",
+  "dir": "[panting, frantic] This passage forks. And forks again."
+ },
+ "c7_lost-1": {
+  "d": 4.83,
+  "p": 0.06,
+  "h": "d3749683",
+  "t": "I've lost the direction. The sound is behind us, and to the left.",
+  "dir": "[desperate] I've lost the direction. The sound is behind us, and to the left."
+ },
+ "c7_lost-2": {
+  "d": 4.36,
+  "p": 0.06,
+  "h": "59052660",
+  "t": "We'll keep going. I'll call when...",
+  "dir": "[exhausted, trailing off] We'll keep going. I'll call when..."
+ },
+ "c7_04m-0": {
+  "d": 6.27,
+  "p": 0.06,
+  "h": "44366413",
+  "t": "Left. Left again. Up the narrow ramp. Just as the map says.",
+  "dir": "[breathless, focused] Left. Left again. Up the narrow ramp. Just as the map says."
+ },
+ "c7_04m-1": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "41f11828",
+  "t": "It went the other way.",
+  "dir": "[gasping relief] It went the other way."
+ },
+ "c7_04-0": {
+  "d": 4.6,
+  "p": 0.06,
+  "h": "c2bed689",
+  "t": "We're ahead of it. I can see the ramp. Daylight.",
+  "dir": "[breathless, hopeful] We're ahead of it. I can see the ramp. Daylight."
+ },
+ "c7_04-1": {
+  "d": 6.92,
+  "p": 0.06,
+  "h": "71f4d4d5",
+  "t": "The floor shines behind it. Swept clean. That is why the tunnels are clean, Base.",
+  "dir": "[dawning horror] The floor shines behind it. Swept clean. That is why the tunnels are clean, Base."
+ },
+ "c7_04-2": {
+  "d": 5.72,
+  "p": 0.06,
+  "h": "a97ff5b7",
+  "t": "It's still coming. Slower now. It doesn't like the cold.",
+  "dir": "[panting] It's still coming. [a little hope] Slower now. It doesn't like the cold."
+ },
+ "c7_05a-0": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "a0cb097e",
+  "t": "No. No looking back.",
+  "dir": "[firm, breathless] No. No looking back."
+ },
+ "c7_05b-0": {
+  "d": 3.47,
+  "p": 0.06,
+  "h": "56d3f5e4",
+  "t": "Fifty yards. A wall of bubbles, glowing.",
+  "dir": "[terrified] Fifty yards. A wall of bubbles, glowing."
+ },
+ "c7_05b-1": {
+  "d": 5.22,
+  "p": 0.06,
+  "h": "f3a7b62c",
+  "t": "Tekeli-li! Tekeli-li! It's mocking us, Base.",
+  "dir": "[shouting] Tekeli-li! Tekeli-li! [bitter, frightened] It's mocking us, Base."
+ },
+ "c7_morph-0": {
+  "d": 2.85,
+  "p": 0.06,
+  "h": "61277cfa",
+  "t": "Danforth can't keep up. The fever.",
+  "dir": "[desperate, panting] Danforth can't keep up. The fever."
+ },
+ "c7_morph-1": {
+  "d": 5.41,
+  "p": 0.06,
+  "h": "41773edb",
+  "t": "The morphine. I saved it. Thank God you made me save it.",
+  "dir": "[relieved, emotional] The morphine. I saved it. Thank God you made me save it."
+ },
+ "c7_morph-2": {
+  "d": 5.22,
+  "p": 0.06,
+  "h": "c7dc33b0",
+  "t": "He can walk. For now. Up the ramp.",
+  "dir": "[urgent] He can walk. For now. Up the ramp."
+ },
+ "c7_07-0": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "779207fa",
+  "t": "Danforth can't keep up. The fever.",
+  "dir": "[desperate, panting] Danforth can't keep up. The fever."
+ },
+ "c7_07-1": {
+  "d": 6.03,
+  "p": 0.06,
+  "h": "d6bd0bbb",
+  "t": "I can carry him and perhaps not make it. Or I can make it.",
+  "dir": "[anguished] I can carry him and perhaps not make it. Or I can make it."
+ },
+ "c7_07-2": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "67ad13cb",
+  "t": "Base. Tell me what to do.",
+  "dir": "[pleading, voice breaking] Base. Tell me what to do."
+ },
+ "c7_08a-0": {
+  "d": 3.24,
+  "p": 0.06,
+  "h": "c1030016",
+  "t": "Thank you. I was hoping you would say that.",
+  "dir": "[emotional, grateful] Thank you. I was hoping you would say that."
+ },
+ "c7_08a-1": {
+  "d": 4.68,
+  "p": 0.06,
+  "h": "6d012c97",
+  "t": "Up the ramp. One step. Another.",
+  "dir": "[straining, determined] Up the ramp. One step. Another."
+ },
+ "c7_08b-0": {
+  "d": 1.28,
+  "p": 0.06,
+  "h": "d2fb7e13",
+  "t": "I...",
+  "dir": "[stunned] I..."
+ },
+ "c7_08b-1": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "1d0fda0c",
+  "t": "Yes. Yes.",
+  "dir": "[broken, barely audible] Yes. Yes."
+ },
+ "c7_08b-2": {
+  "d": 2.04,
+  "p": 0.06,
+  "h": "8ee7796b",
+  "t": "He's calling my name, Base.",
+  "dir": "[devastated, voice cracking] He's calling my name, Base."
+ },
+ "c8_start-1": {
+  "d": 5.41,
+  "p": 0.06,
+  "h": "4d5129d8",
+  "t": "I'm out. I'm at the plane. Alone.",
+  "dir": "[exhausted, hollow] I'm out. I'm at the plane. [grief] Alone."
+ },
+ "c8_start-2": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "e4a64d29",
+  "t": "We're out. We're at the plane.",
+  "dir": "[exhausted, relieved] We're out. We're at the plane."
+ },
+ "c8_02-0": {
+  "d": 3.71,
+  "p": 0.06,
+  "h": "e4914e8b",
+  "t": "The fuel line. I never fixed the fuel line.",
+  "dir": "[dismayed] The fuel line. I never fixed the fuel line."
+ },
+ "c8_02-1": {
+  "d": 4.75,
+  "p": 0.06,
+  "h": "0c55aa99",
+  "t": "I need a quarter of an hour. I don't know if I have a quarter of an hour.",
+  "dir": "[anxious] I need a quarter of an hour. [worried, quieter] I don't know if I have a quarter of an hour."
+ },
+ "c8_02a-0": {
+  "d": 0.91,
+  "p": 0.06,
+  "h": "7e39b927",
+  "t": "Stand by.",
+  "dir": "[focused] Stand by."
+ },
+ "c8_02b-0": {
+  "d": 2.04,
+  "p": 0.06,
+  "h": "81a79953",
+  "t": "Starting the engine.",
+  "dir": "[tense] Starting the engine."
+ },
+ "c8_02b-1": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "90f72a2e",
+  "t": "It's catching... no. It's dying.",
+  "dir": "[hopeful] It's catching... [despairing] no. It's dying."
+ },
+ "c8_02b-2": {
+  "d": 2.59,
+  "p": 0.06,
+  "h": "32fb5871",
+  "t": "Base, I can hear it coming up the ramp.",
+  "dir": "[terrified whisper] Base, I can hear it coming up the ramp."
+ },
+ "c8_02b-3": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "bb85c1fe",
+  "t": "tekeli-li. tekeli-li.",
+  "dir": "[faint, distant whisper] tekeli-li. tekeli-li."
+ },
+ "c8_03-1": {
+  "d": 2.12,
+  "p": 0.06,
+  "h": "47d36282",
+  "t": "Engine's turning. It'll fly.",
+  "dir": "[relieved, excited] Engine's turning. It'll fly."
+ },
+ "c8_03-2": {
+  "d": 4.91,
+  "p": 0.06,
+  "h": "4a528630",
+  "t": "The plateau is too rough for a long run. I'll need every advantage.",
+  "dir": "[focused, serious] The plateau is too rough for a long run. I'll need every advantage."
+ },
+ "c8_04a-0": {
+  "d": 4.99,
+  "p": 0.06,
+  "h": "a3aa7535",
+  "t": "The tent. The spare tins. Lake's instruments.",
+  "dir": "[hurried, listing] The tent. The spare tins. Lake's instruments."
+ },
+ "c8_04a-1": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "c9c0f99c",
+  "t": "Not the plates. Never the plates.",
+  "dir": "[firm, protective] Not the plates. Never the plates."
+ },
+ "c8_04a-2": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "a4cadced",
+  "t": "Rolling. It's lifting. It's lifting.",
+  "dir": "[tense, then elated] Rolling. It's lifting. It's lifting."
+ },
+ "c8_04b-0": {
+  "d": 3.79,
+  "p": 0.06,
+  "h": "f970e616",
+  "t": "Everything stays. It'll be a long run, and a thirsty one.",
+  "dir": "[decisive] Everything stays. It'll be a long run, and a thirsty one."
+ },
+ "c8_04b-1": {
+  "d": 4.99,
+  "p": 0.06,
+  "h": "34a8bd29",
+  "t": "Rolling. Rolling. Up.",
+  "dir": "[straining, then relieved] Rolling. Rolling. Up."
+ },
+ "c8_05-0": {
+  "d": 2.66,
+  "p": 0.06,
+  "h": "77d07e94",
+  "t": "Airborne. Climbing for the pass.",
+  "dir": "[relieved, focused] Airborne. Climbing for the pass."
+ },
+ "c8_05-1": {
+  "d": 2.27,
+  "p": 0.06,
+  "h": "93d3f44e",
+  "t": "The engine's running rough this high.",
+  "dir": "[worried] The engine's running rough this high."
+ },
+ "c8_05b-0": {
+  "d": 4.28,
+  "p": 0.06,
+  "h": "a0647e93",
+  "t": "Over the pass. The plateau is falling away behind us.",
+  "dir": "[exhales, relieved] Over the pass. The plateau is falling away behind us."
+ },
+ "c8_alone-0": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "3bc8b617",
+  "t": "There is an empty seat beside me.",
+  "dir": "[quiet grief] There is an empty seat beside me."
+ },
+ "c8_alone-1": {
+  "d": 3.79,
+  "p": 0.06,
+  "h": "156fb0a7",
+  "t": "I keep thinking I hear him on the wind.",
+  "dir": "[haunted, softly] I keep thinking I hear him on the wind."
+ },
+ "c8_06-0": {
+  "d": 3.94,
+  "p": 0.06,
+  "h": "3f9e5556",
+  "t": "Danforth is at the window. He's turning to look back at the peaks.",
+  "dir": "[alarmed] Danforth is at the window. He's turning to look back at the peaks."
+ },
+ "c8_07a-0": {
+  "d": 3.63,
+  "p": 0.06,
+  "h": "e73e372e",
+  "t": "I've told him. He's put his face in his hands.",
+  "dir": "[relieved, sad] I've told him. He's put his face in his hands."
+ },
+ "c8_07a-1": {
+  "d": 2.04,
+  "p": 0.06,
+  "h": "e6d5bf76",
+  "t": "Thank you.",
+  "dir": "[softly, grateful] Thank you."
+ },
+ "c8_07b-0": {
+  "d": 1.72,
+  "p": 0.06,
+  "h": "9b4a0942",
+  "t": "He looked.",
+  "dir": "[dread] He looked."
+ },
+ "c8_07b-1": {
+  "d": 4.99,
+  "p": 0.06,
+  "h": "212effe7",
+  "t": "He's screaming, Base. At something beyond the peaks. Something taller than the mountains.",
+  "dir": "[panicked] He's screaming, Base. At something beyond the peaks. [horrified] Something taller than the mountains."
+ },
+ "c8_07b-2": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "696ba13e",
+  "t": "I can't make him stop.",
+  "dir": "[desperate, helpless] I can't make him stop."
+ },
+ "c9_start-1": {
+  "d": 3.79,
+  "p": 0.06,
+  "h": "7c5ae29b",
+  "t": "I'm through the pass. The range is behind me.",
+  "dir": "[weary, hollow] I'm through the pass. The range is behind me."
+ },
+ "c9_start-2": {
+  "d": 3.16,
+  "p": 0.06,
+  "h": "abc54f32",
+  "t": "We're through the pass. The range is behind us.",
+  "dir": "[weary relief] We're through the pass. The range is behind us."
+ },
+ "c9_start-3": {
+  "d": 4.99,
+  "p": 0.06,
+  "h": "be622444",
+  "t": "Danforth's gone quiet. He's whispering one word, over and over.",
+  "dir": "[worried, quiet] Danforth's gone quiet. He's whispering one word, over and over."
+ },
+ "c9_start-4": {
+  "d": 2.12,
+  "p": 0.06,
+  "h": "a405f4cf",
+  "t": "Four hundred miles to base.",
+  "dir": "[tired, steady] Four hundred miles to base."
+ },
+ "c9_start-5": {
+  "d": 3.24,
+  "p": 0.06,
+  "h": "d897f64d",
+  "t": "The tanks are low. Lower than I would like.",
+  "dir": "[concerned] The tanks are low. Lower than I would like."
+ },
+ "c9_02a-0": {
+  "d": 1.72,
+  "p": 0.06,
+  "h": "f3ca4590",
+  "t": "Enough. Just.",
+  "dir": "[tight] Enough. Just."
+ },
+ "c9_02a-1": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "2713df34",
+  "t": "Not enough for mistakes.",
+  "dir": "[serious] Not enough for mistakes."
+ },
+ "c9_02b-0": {
+  "d": 5.41,
+  "p": 0.06,
+  "h": "d0132083",
+  "t": "I'm awake. I don't think I'll sleep again for a long time.",
+  "dir": "[exhausted, quiet] I'm awake. I don't think I'll sleep again for a long time."
+ },
+ "c9_02b-1": {
+  "d": 5.56,
+  "p": 0.06,
+  "h": "55e862ba",
+  "t": "Keep talking, Base. Your voice is the only thing that isn't that place.",
+  "dir": "[warm, vulnerable] Keep talking, Base. Your voice is the only thing that isn't that place."
+ },
+ "c9_025-0": {
+  "d": 5.8,
+  "p": 0.06,
+  "h": "7b94a68b",
+  "t": "Danforth wants to know what we'll tell them. At base. At home.",
+  "dir": "[thoughtful, tired] Danforth wants to know what we'll tell them. At base. At home."
+ },
+ "c9_025-1": {
+  "d": 2.93,
+  "p": 0.06,
+  "h": "24f774f5",
+  "t": "I keep rehearsing what I'll say about Danforth.",
+  "dir": "[sad, reflective] I keep rehearsing what I'll say about Danforth."
+ },
+ "c9_03-0": {
+  "d": 7.08,
+  "p": 0.06,
+  "h": "01c671e9",
+  "t": "The tin. Lake's tin. It's empty, Base. The lid is still on.",
+  "dir": "[chilled, slowly] The tin. Lake's tin. It's empty, Base. [whispering] The lid is still on."
+ },
+ "c9_03-1": {
+  "d": 3.87,
+  "p": 0.06,
+  "h": "f51d1a96",
+  "t": "Long flight now. I'll call when there's something to see.",
+  "dir": "[tired, calmer] Long flight now. I'll call when there's something to see."
+ },
+ "c9_04-1": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "cc5bc4c4",
+  "t": "Base. There's weather ahead. A wall of it. White.",
+  "dir": "[alert, concerned] Base. There's weather ahead. A wall of it. White."
+ },
+ "c9_04-2": {
+  "d": 3,
+  "p": 0.06,
+  "h": "6a58c3e7",
+  "t": "I can climb over it, or go round to the east.",
+  "dir": "[weighing it] I can climb over it, or go round to the east."
+ },
+ "c9_04-3": {
+  "d": 5.15,
+  "p": 0.06,
+  "h": "b2f513a1",
+  "t": "Over burns fuel. Round costs time, and the light's going.",
+  "dir": "[serious] Over burns fuel. Round costs time, and the light's going."
+ },
+ "c9_05a-0": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "8b36f80a",
+  "t": "Climbing. The engine's labouring.",
+  "dir": "[straining] Climbing. The engine's labouring."
+ },
+ "c9_05a-1": {
+  "d": 4.13,
+  "p": 0.06,
+  "h": "a4a1db95",
+  "t": "We're over. Stars above, cloud below.",
+  "dir": "[relieved, quiet wonder] We're over. Stars above, cloud below."
+ },
+ "c9_05b-0": {
+  "d": 1.41,
+  "p": 0.06,
+  "h": "62693f67",
+  "t": "Round, then.",
+  "dir": "[resigned] Round, then."
+ },
+ "c9_05b-1": {
+  "d": 4.6,
+  "p": 0.06,
+  "h": "ade7b992",
+  "t": "It's getting dark. I'm flying by the compass now.",
+  "dir": "[tense, focused] It's getting dark. I'm flying by the compass now."
+ },
+ "c9_short-1": {
+  "d": 1.38,
+  "p": 0.06,
+  "h": "1cafa50d",
+  "t": "The engine's coughing.",
+  "dir": "[alarmed] The engine's coughing."
+ },
+ "c9_short-2": {
+  "d": 3.08,
+  "p": 0.06,
+  "h": "f301ccf9",
+  "t": "Base, we're out. The gauge is on the stop.",
+  "dir": "[urgent] Base, we're out. The gauge is on the stop."
+ },
+ "c9_short-3": {
+  "d": 4.44,
+  "p": 0.06,
+  "h": "d9a06b74",
+  "t": "I can see your smoke. I can see the camp. It's twenty miles off.",
+  "dir": "[bittersweet, hopeful] I can see your smoke. I can see the camp. It's twenty miles off."
+ },
+ "c9_short-4": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "3a0170c6",
+  "t": "Putting it down on the ice. We'll walk.",
+  "dir": "[calm, determined] Putting it down on the ice. We'll walk."
+ },
+ "c9_07-1": {
+  "d": 2.19,
+  "p": 0.06,
+  "h": "d9e47d3e",
+  "t": "Base. I can see it.",
+  "dir": "[emotional, hopeful] Base. I can see it."
+ },
+ "c9_07-2": {
+  "d": 5.12,
+  "p": 0.06,
+  "h": "ca8d0606",
+  "t": "Smoke. Your smoke. The huts, on the edge of the sound.",
+  "dir": "[relieved, near tears] Smoke. Your smoke. The huts, on the edge of the sound."
+ },
+ "c9_07-3": {
+  "d": 3.32,
+  "p": 0.06,
+  "h": "dbca9df3",
+  "t": "Is that you on the ice? Waving?",
+  "dir": "[delighted laugh] Is that you on the ice? Waving?"
+ },
+ "c9_08-0": {
+  "d": 2.12,
+  "p": 0.06,
+  "h": "705d9638",
+  "t": "Coming in. Flaps down.",
+  "dir": "[focused, steady] Coming in. Flaps down."
+ },
+ "c9_08-1": {
+  "d": 1.57,
+  "p": 0.06,
+  "h": "fc5ef207",
+  "t": "Hold on.",
+  "dir": "[tense] Hold on."
+ },
+ "c9_09-1": {
+  "d": 1.46,
+  "p": 0.06,
+  "h": "865387fe",
+  "t": "We're down.",
+  "dir": "[exhales, overwhelmed] We're down."
+ },
+ "c9_end_alone-0": {
+  "d": 3.55,
+  "p": 0.06,
+  "h": "d97259d2",
+  "t": "I'm on the ice. I'm walking toward the huts.",
+  "dir": "[exhausted, hollow] I'm on the ice. I'm walking toward the huts."
+ },
+ "c9_end_alone-1": {
+  "d": 4.36,
+  "p": 0.06,
+  "h": "b8b974f9",
+  "t": "There's only me, Base. There will only ever be me.",
+  "dir": "[grief, quietly] There's only me, Base. There will only ever be me."
+ },
+ "c9_end_saw-0": {
+  "d": 2.74,
+  "p": 0.06,
+  "h": "4e270afd",
+  "t": "Both of us. Danforth is walking.",
+  "dir": "[subdued relief] Both of us. Danforth is walking."
+ },
+ "c9_end_saw-1": {
+  "d": 2.59,
+  "p": 0.06,
+  "h": "aeeb4182",
+  "t": "He won't take his eyes off the south.",
+  "dir": "[haunted, sad] He won't take his eyes off the south."
+ },
+ "c9_end_clear-0": {
+  "d": 3.24,
+  "p": 0.06,
+  "h": "dd7a911c",
+  "t": "Both of us. Alive.",
+  "dir": "[joyful, near tears] Both of us. Alive."
+ },
+ "c9_end_clear-1": {
+  "d": 5.72,
+  "p": 0.06,
+  "h": "2a4ea182",
+  "t": "Danforth is climbing out. He's laughing, or crying. Both.",
+  "dir": "[laughing, emotional] Danforth is climbing out. He's laughing, or crying. Both."
+ },
+ "c9_end_clear-2": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "24bef3ad",
+  "t": "We'll tell them the truth. Or as much of it as they can stand.",
+  "dir": "[thoughtful, wry] We'll tell them the truth. Or as much of it as they can stand."
+ },
+ "c9_end_clear-3": {
+  "d": 2.43,
+  "p": 0.06,
+  "h": "729d1576",
+  "t": "Put the kettle on, Base. We're coming in.",
+  "dir": "[warm, tired smile] Put the kettle on, Base. We're coming in."
+ },
+ "c9_10-0": {
+  "d": 2.74,
+  "p": 0.06,
+  "h": "28a2fb3a",
+  "t": "Both of us. Alive.",
+  "dir": "[joyful, near tears] Both of us. Alive."
+ },
+ "c9_10-1": {
+  "d": 5.22,
+  "p": 0.06,
+  "h": "77c0c3b2",
+  "t": "Base, I have Lake's notebook. The map. Twelve plates.",
+  "dir": "[serious, weighty] Base, I have Lake's notebook. The map. Twelve plates."
+ },
+ "c9_10-2": {
+  "d": 5.56,
+  "p": 0.06,
+  "h": "8896f7b0",
+  "t": "They will want to go back. The university. Others. Next season.",
+  "dir": "[troubled] They will want to go back. The university. Others. Next season."
+ },
+ "c9_11a-0": {
+  "d": 3.24,
+  "p": 0.06,
+  "h": "6f6afbf2",
+  "t": "Very well. Let them see what we saw.",
+  "dir": "[resolved, grave] Very well. Let them see what we saw."
+ },
+ "c9_11a-1": {
+  "d": 2.51,
+  "p": 0.06,
+  "h": "3ad0edad",
+  "t": "Put the kettle on, Base. We're coming in.",
+  "dir": "[warm, tired smile] Put the kettle on, Base. We're coming in."
+ },
+ "c9_11b-0": {
+  "d": 2.35,
+  "p": 0.06,
+  "h": "03971e27",
+  "t": "Yes. They would only go back to look.",
+  "dir": "[quiet agreement] Yes. They would only go back to look."
+ },
+ "c9_11b-1": {
+  "d": 5.56,
+  "p": 0.06,
+  "h": "11a9217a",
+  "t": "I'll keep the notebook. If anyone tries to go, I'll tell them everything.",
+  "dir": "[firm, resolved] I'll keep the notebook. If anyone tries to go, I'll tell them everything."
+ },
+ "c9_11b-2": {
+  "d": 4.21,
+  "p": 0.06,
+  "h": "b67380c5",
+  "t": "Every word of it true. And no one will believe me.",
+  "dir": "[bitter, weary laugh] Every word of it true. And no one will believe me."
  }
 }

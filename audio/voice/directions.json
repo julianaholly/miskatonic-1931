@@ -294,7 +294,7 @@
  "c8_start-1": "[exhausted, hollow] I'm out. I'm at the plane. [grief] Alone.",
  "c8_start-2": "[exhausted, relieved] We're out. We're at the plane.",
  "c8_02-0": "[dismayed] The fuel line. I never fixed the fuel line.",
- "c8_02-1": "[anxious, rushed] I need a quarter of an hour. I don't know if I have a quarter of an hour.",
+ "c8_02-1": "[anxious] I need a quarter of an hour. [worried, quieter] I don't know if I have a quarter of an hour.",
  "c8_02a-0": "[focused] Stand by.",
  "c8_02b-0": "[tense] Starting the engine.",
  "c8_02b-1": "[hopeful] It's catching... [despairing] no. It's dying.",
