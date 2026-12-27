@@ -26,6 +26,8 @@ writeFileSync(out + 'index.html', `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0A09">
+<script>/* served under a folder (julianaholly.com/miskatonic): relative files need the trailing slash */
+{ const p = location.pathname; if (!p.endsWith('/') && !p.split('/').pop().includes('.')) location.replace(p + '/' + location.search + location.hash); }</script>
 <link rel="icon" href="${favicon}">
 ${head}
 </head>
